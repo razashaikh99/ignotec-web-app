@@ -4,14 +4,19 @@ import { ArrowRight } from "lucide-react";
 import { featureCard4 } from "../../../assets/images";
 
 const groups = [
-    { title: "Company", items: [
-        ["Overview", "/startup-enablement"],
-        ["Leadership", "/startup-enablement/leadership"],
-        ["Global Presence", "/startup-enablement/global-presence"],
+    { title: "Launch Your Startup", items: [
+        ["Idea Validation", "/startup-enablement/idea-validation"],
+        ["Product Discovery & Strategy", "/startup-enablement/product-discovery-strategy"],
+        ["MVP Development", "/startup-enablement/mvp-development"],
+        ["Startup Branding", "/startup-enablement/startup-branding"],
+        ["Go-to-Market Strategy", "/startup-enablement/go-to-market-strategy"],
     ] },
-    { title: "Connect", items: [
-        ["Contact Us", "/contact"],
-        ["Partners", "/startup-enablement/partners"],
+    { title: "Scale Your Startup", items: [
+        ["Technology Consulting", "/startup-enablement/technology-consulting"],
+        ["Product Scaling", "/startup-enablement/product-scaling"],
+        ["Customer Acquisition", "/startup-enablement/customer-acquisition"],
+        ["Operational Automation", "/startup-enablement/operational-automation"],
+        ["Dedicated Technology Teams", "/startup-enablement/dedicated-technology-teams"],
     ] },
 ];
 
@@ -23,8 +28,9 @@ const StartupDropdown = ({ mobile = false, onNavigate }) => (
             <aside className="bg-[#f3f3f3] p-8 2xl:p-14">
                 <Link to="/startup-enablement" onClick={onNavigate} className="text-2xl font-medium hover:underline">Startup Enablement</Link>
                 <img src={featureCard4} alt="" className="mt-8 aspect-3/2 w-full object-cover" />
-                <h3 className="mt-7 text-lg font-medium leading-relaxed 2xl:text-xl">Discover our mission, vision, and leadership team</h3>
-                <Button to="/startup-enablement" onClick={onNavigate} variant="text" className="mt-7  hover:underline">LEARN MORE</Button>
+                <h3 className="mt-7 text-lg font-medium leading-relaxed 2xl:text-xl">From idea to impact.</h3>
+                <p className="mt-3 text-sm leading-6 text-[#304971]">Your technology and growth partner at every stage of the startup journey.</p>
+                <Button to="/startup-enablement" onClick={onNavigate} variant="text" className="mt-7  hover:underline">BUILD YOUR STARTUP</Button>
             </aside>
         )}
         <div className={mobile ? "space-y-3" : "grid grid-cols-2 content-start gap-8 px-10 py-8 2xl:gap-12 2xl:px-24"}>

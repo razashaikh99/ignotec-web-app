@@ -4,25 +4,19 @@ import { ArrowRight } from "lucide-react";
 import { featureCard3 } from "../../../assets/images";
 
 const groups = [
-    { title: "Company Overview", items: [
+    { title: "Our Company", items: [
         ["Who We Are", "/about"],
-        ["Digital Showcase", "/about/digital-showcase"],
-        ["Trusted Collaborations", "/about/trusted-collaborations"],
-        ["Partner Experiences", "/about/partner-experiences"],
-        ["Manifesto", "/about/manifesto"],
-    ] },
-    { title: "Corporate Resources & Responsibility", items: [
-        ["Blogs", "/insights/blogs"],
-        ["News & Updated", "/insights/news"],
-        ["Sustainability & ESG", "/about/sustainability-esg"],
-        ["Community Engagement", "/about/community-engagement"],
+        ["Mission & Vision", "/about/mission-vision"],
+        ["Leadership & Team", "/about/leadership-team"],
+        ["Our Approach", "/about/our-approach"],
+        ["Global Presence", "/about/global-presence"],
     ] },
     { title: "Connect With Us", items: [
-        ["Facebook", "/about/connect/facebook"],
-        ["Instagram", "/about/connect/instagram"],
-        ["LinkedIn", "/about/connect/linkedin"],
-        ["WhatsApp", "/about/connect/whatsapp"],
-        ["Support Center", "/support"],
+        ["Partners & Collaborations", "/about/partners-collaborations"],
+        ["Our Portfolio", "/about/portfolio"],
+        ["Careers", "/careers"],
+        ["Life at Ignotec", "/about/life-at-ignotec"],
+        ["Contact Us", "/contact"],
     ] },
 ];
 
@@ -53,12 +47,12 @@ const AboutDropdown = ({ mobile = false, onNavigate }) => (
                 <aside className="bg-[#f3f3f3] p-8 2xl:p-14">
                     <Link to="/about" onClick={onNavigate} className="text-2xl font-medium hover:underline">About Us</Link>
                     <img src={featureCard3} alt="" className="mt-8 aspect-3/2 w-full object-cover" />
-                    <h3 className="mt-7 text-lg font-medium leading-relaxed 2xl:text-xl">Financial performance and shareholder information</h3>
-                    <Button to="/about/financial-performance" onClick={onNavigate} variant="text" className="mt-7  hover:underline">LEARN MORE</Button>
+                    <h3 className="mt-7 text-lg font-medium leading-relaxed 2xl:text-xl">Built on expertise. Driven by innovation.</h3>
+                    <p className="mt-3 text-sm leading-6 text-[#304971]">Discover the people, purpose and thinking behind Ignotec.</p>
+                    <Button to="/about" onClick={onNavigate} variant="text" className="mt-7 hover:underline">DISCOVER IGNOTEC</Button>
                 </aside>
                 <div className="grid grid-cols-2 content-start gap-8 px-10 py-8 2xl:gap-12 2xl:px-24">
-                    <div className="space-y-6">{groups.slice(0, 2).map((group) => <AboutGroup key={group.title} group={group} onNavigate={onNavigate} />)}</div>
-                    <AboutGroup group={groups[2]} onNavigate={onNavigate} />
+                    {groups.map((group) => <AboutGroup key={group.title} group={group} onNavigate={onNavigate} />)}
                 </div>
             </>
         )}

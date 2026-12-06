@@ -17,6 +17,7 @@ import DigitalAssetsDropdown from "./components/DigitalAssetsDropdown";
 import StartupDropdown from "./components/StartupDropdown";
 import AboutDropdown from "./components/AboutDropdown";
 import MobileDropdown from "./components/MobileDropdown";
+import InsightsDropdown from "./components/InsightsDropdown";
 
 const dropdownComponents = {
     "/services": ServicesDropdown,
@@ -101,12 +102,20 @@ const Header = () => {
                 {/* Right Navigation */}
                 <div className="hidden h-full items-center xl:flex">
                     <div className="flex h-full items-center gap-8">
-                        <NavLink
-                            to="/careers"
-                            className="text-sm font-medium text-white/90 transition-colors hover:text-white"
-                        >
-                            Careers
-                        </NavLink>
+                        <div className="flex h-full items-center" onMouseEnter={() => setActiveDropdown("/insights")} onMouseLeave={closeDropdown}
+                            onBlur={(event) => {
+                                if (!event.currentTarget.contains(event.relatedTarget)) closeDropdown();
+                            }}>
+                            <button type="button" aria-expanded={activeDropdown === "/insights"} aria-controls="insights-dropdown" onFocus={() => setActiveDropdown("/insights")} onClick={() => setActiveDropdown("/insights")} className="flex h-full cursor-pointer items-center gap-1.5 text-sm font-medium text-white/90 hover:text-white">
+                                Insights
+                                <ChevronDown aria-hidden="true" className={`size-4 transition-transform ${activeDropdown === "/insights" ? "rotate-180" : ""}`} strokeWidth={4} />
+                            </button>
+                            {activeDropdown === "/insights" && (
+                                <div id="insights-dropdown" className="services-dropdown absolute top-full left-0 max-h-[calc(100dvh-88px)] w-full overflow-y-auto">
+                                    <InsightsDropdown onNavigate={closeDropdown} />
+                                </div>
+                            )}
+                        </div>
 
                         <div className="flex h-full items-center" onMouseEnter={() => setActiveDropdown("/about")} onMouseLeave={closeDropdown}
                             onBlur={(event) => {
@@ -199,13 +208,9 @@ const Header = () => {
                         )
                     ))}
 
-                    <NavLink
-                        to="/careers"
-                        onClick={handleCloseMenu}
-                        className="border-b border-white/10 py-4 text-base font-medium text-white/90"
-                    >
-                        Careers
-                    </NavLink>
+                    <MobileDropdown label="Insights" isOpen={activeMobileDropdown === "/insights"} onToggle={() => toggleMobileDropdown("/insights")}>
+                        <InsightsDropdown mobile onNavigate={handleCloseMenu} />
+                    </MobileDropdown>
 
                     <MobileDropdown label="About Us" isOpen={activeMobileDropdown === "/about"} onToggle={() => toggleMobileDropdown("/about")}>
                         <AboutDropdown mobile onNavigate={handleCloseMenu} />

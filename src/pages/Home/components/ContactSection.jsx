@@ -10,7 +10,7 @@ const flagAssets = import.meta.glob("/node_modules/country-flag-icons/3x2/*.svg"
 const countries = getCountries().map((value) => ({ value, label: countryNames.of(value) })).sort((a, b) => a.label.localeCompare(b.label));
 const initialValues = { firstName: "", lastName: "", phone: "", country: "", email: "", message: "", termsAccepted: false };
 
-const ContactSection = () => {
+const ContactSection = ({ page = false }) => {
     const id = useId();
     const formRef = useRef(null);
     const countryRef = useRef(null);
@@ -66,11 +66,18 @@ const ContactSection = () => {
     );
 
     return (
-        <section className="relative isolate overflow-hidden bg-black py-16 lg:py-20">
-            <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_right_bottom,#c111a9_0%,#521b55_25%,transparent_65%)]" />
+        <section className={`relative isolate overflow-hidden py-16 lg:py-24 ${page ? "bg-[#faf9fc]" : "bg-black"}`}>
+            {!page && <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_right_bottom,#c111a9_0%,#521b55_25%,transparent_65%)]" />}
             <div className="mx-auto grid max-w-360 items-center gap-12 px-6 lg:grid-cols-2 lg:gap-24 lg:px-14">
-                <h2 className="max-w-140 text-3xl leading-tight font-normal tracking-tight text-white sm:text-4xl">Let's <span className="bg-linear-to-r from-purple-400 to-fuchsia-400 bg-clip-text text-transparent">build what's</span><br /> next, together.</h2>
-                <form ref={formRef} onSubmit={submit} noValidate className="w-full rounded-3xl bg-white p-6 shadow-2xl sm:p-9">
+                {page ? (
+                    <div className="max-w-110">
+                        <h2 className="text-2xl leading-snug font-normal text-black sm:text-[28px]">
+                            Continue Your Journey <strong className="font-bold">To Explore, Learn, And Succeed With Ignotec!</strong>
+                        </h2>
+                    </div>
+                ) : <h2 className="max-w-140 text-3xl leading-tight font-normal tracking-tight text-white sm:text-4xl">Let's <span className="bg-linear-to-r from-purple-400 to-fuchsia-400 bg-clip-text text-transparent">build what's</span><br /> next, together.</h2>}
+                <form ref={formRef} onSubmit={submit} noValidate className={`w-full rounded-3xl bg-white p-6 sm:p-9 ${page ? "border border-purple-100 shadow-xl shadow-purple-950/5" : "shadow-2xl"}`}>
+                    {page && <div className="mb-7"><h2 className="text-xl font-medium text-slate-950">Tell us about your project</h2><p className="mt-2 text-sm text-slate-500">Fields marked <span className="text-red-500">*</span> are required.</p></div>}
                     <div className="space-y-5">
                         <div className="grid gap-4 sm:grid-cols-2">
                             {input("firstName", "First name", "First name", "text", true, "given-name")}
