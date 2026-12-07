@@ -1,6 +1,7 @@
 import { useId, useState } from "react";
 import { Link } from "react-router-dom";
-import { FaLinkedinIn, FaFacebookF, FaInstagram, FaYoutube, FaXTwitter } from "react-icons/fa6";
+import { FaLinkedinIn, FaFacebookF, FaInstagram, FaPinterestP, FaBehance, FaXTwitter } from "react-icons/fa6";
+import { contactEmail, socialLinks } from "../../config/contact";
 import Button from "../Button";
 
 const services = [
@@ -32,11 +33,9 @@ const columns = [
     { title: "Quick Links", links: [["Start Here", "/"], ["Who we are", "/about"], ["Career", "/careers"], ["Blogs", "/insights/blogs"], ["Connect With Us", "/contact"]] },
 ];
 const legal = [["Privacy Policy", "/privacy-policy"], ["Terms & Conditions", "/terms"], ["Sitemap", "/sitemap"], ["Cookie Policy", "/cookie-policy"]];
-// Preview routes until company social URLs are supplied.
-const socials = [{ name: "LinkedIn", slug: "linkedin" }, { name: "Facebook", slug: "facebook" }, { name: "Instagram", slug: "instagram" }, { name: "YouTube", slug: "youtube" }, { name: "X", slug: "x" }];
 
 const SocialIcon = ({ name }) => {
-    const icons = { LinkedIn: FaLinkedinIn, Facebook: FaFacebookF, Instagram: FaInstagram, YouTube: FaYoutube, X: FaXTwitter };
+    const icons = { LinkedIn: FaLinkedinIn, Facebook: FaFacebookF, Instagram: FaInstagram, Pinterest: FaPinterestP, Behance: FaBehance, X: FaXTwitter };
     const Icon = icons[name];
     return <Icon aria-hidden="true" size={20} className="shrink-0" />;
 };
@@ -91,10 +90,13 @@ const Footer = () => {
                             {status && <p role="status" className="mt-2 text-xs text-green-700">{status}</p>}
                         </form>
                     </div>
-                    <div className="flex items-center gap-3" aria-label="Social links">
-                        {socials.map(({ name, slug }) => <Link key={name} to={`/about/connect/${slug}`} aria-label={name} className="flex size-11 items-center justify-center rounded-full bg-[#d9d9d9] text-[#383838] transition-colors hover:bg-purple-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4">
+                    <div className="space-y-4">
+                        <a href={`mailto:${contactEmail}`} className="text-sm hover:text-purple-700 hover:underline">{contactEmail}</a>
+                    <div className="flex flex-wrap items-center gap-3" aria-label="Social links">
+                        {socialLinks.map(({ name, href }) => <a key={name} href={href} target="_blank" rel="noopener noreferrer" aria-label={`${name} (opens in a new tab)`} className="flex size-11 items-center justify-center rounded-full bg-[#d9d9d9] text-[#383838] transition-colors hover:bg-purple-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4">
                             <SocialIcon name={name} />
-                        </Link>)}
+                        </a>)}
+                    </div>
                     </div>
                 </div>
             </div>
