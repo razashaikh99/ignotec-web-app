@@ -4,6 +4,7 @@ import Wrapper from '../components/Wrapper';
 import { lazy, Suspense } from 'react';
 
 const Contact = lazy(() => import('../pages/Contact'));
+const Blogs = lazy(() => import('../pages/Blogs'));
 
 const Router = () => {
     return (
@@ -33,6 +34,11 @@ const Router = () => {
 export default Router;
 
 const routes = [
+    {
+        id: 'blogs',
+        path: '/insights/blogs',
+        component: <Suspense fallback={<div className="min-h-screen bg-[#080714]" role="status" aria-label="Loading blogs page" />}><Blogs /></Suspense>,
+    },
     {
         id: 'contact',
         path: '/contact',

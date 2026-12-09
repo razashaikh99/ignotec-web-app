@@ -1,36 +1,18 @@
 import { useId, useState } from "react";
 import { Link } from "react-router-dom";
+import { Mail } from "lucide-react";
 import { FaLinkedinIn, FaFacebookF, FaInstagram, FaPinterestP, FaBehance, FaXTwitter } from "react-icons/fa6";
 import { contactEmail, socialLinks } from "../../config/contact";
 import Button from "../Button";
 
-const services = [
-    [
-        ["Digital Transformation", "/services"],
-        ["Website Design & Development", "/services/website-design-development"],
-        ["Applications Design & Development", "/services/applications-design-development"],
-        ["WordPress & Shopify Development", "/services/wordpress-shopify-development"],
-        ["Marketing & Landing Pages", "/services/marketing-landing-pages"],
-        ["E-Commerce Growth & Management", "/services/e-commerce-growth-management"],
-        ["Branding & Creative Solutions", "/services/branding-creative-solutions"],
-        ["Maintenance Contract", "/services/maintenance-contract"],
-        ["Online Strategy Consultation", "/services/online-strategy-consultation"],
-    ],
-    [
-        ["Digital Marketing & Growth Strategy", "/services"],
-        ["Social Media Marketing", "/services/social-media-marketing"],
-        ["Search Engine Optimization (SEO)", "/services/seo"],
-        ["Search Engine Marketing (SEM)", "/services/sem"],
-        ["PPC Marketing Service", "/services/ppc-marketing"],
-        ["Ads Campaign Management", "/services/ads-campaign-management"],
-        ["Content & Copywriting Solutions", "/services/content-copywriting"],
-        ["Enterprise IT Solutions", "/services/it-infrastructure-management"],
-    ],
-];
+import { serviceMenuGroups } from "../../config/serviceMenu";
+import { industryMenuGroups } from "../../config/industryMenu";
+import { insightMenuGroups } from "../../config/insightMenu";
+
 const columns = [
-    { title: "Industries", links: [["Communications", "/solutions/telecom-media"], ["Banking & Financial Services", "/solutions/banking-financial-services"], ["Public Sector", "/solutions/public-sector"], ["Health", "/solutions/healthcare-life-sciences"], ["Retail", "/solutions/retail-e-commerce"]] },
-    { title: "Insights", links: [["Case Studies", "/case-studies"], ["Newsroom", "/insights/news"], ["Whitepapers / EBooks", "/insights/whitepapers"], ["Blogs", "/insights/blogs"]] },
-    { title: "Quick Links", links: [["Start Here", "/"], ["Who we are", "/about"], ["Career", "/careers"], ["Blogs", "/insights/blogs"], ["Connect With Us", "/contact"]] },
+    { title: "Industries", groups: industryMenuGroups },
+    { title: "Insights", groups: insightMenuGroups },
+    { title: "Quick Links", links: [["Start Here", "/"], ["Who we are", "/about"], ["Career", "/careers"], ["Blogs", "/insights/blogs"], ["Gizmo", "/gizmo"], ["Connect With Us", "/contact"]] },
 ];
 const legal = [["Privacy Policy", "/privacy-policy"], ["Terms & Conditions", "/terms"], ["Sitemap", "/sitemap"], ["Cookie Policy", "/cookie-policy"]];
 
@@ -40,9 +22,9 @@ const SocialIcon = ({ name }) => {
     return <Icon aria-hidden="true" size={20} className="shrink-0" />;
 };
 
-const FooterLinks = ({ links, service = false }) => (
+const FooterLinks = ({ links }) => (
     <ul className="space-y-1.5 text-sm leading-6 sm:space-y-2">
-        {links.map(([label, path], index) => <li key={label} className={service && index === links.length - 1 ? "pt-2" : ""}><Link to={path} className={`transition-colors hover:text-purple-700 focus-visible:underline ${service && index === 0 ? "font-medium" : ""}`}>{label}</Link></li>)}
+        {links.map(([label, path]) => <li key={label}><Link to={path} className="transition-colors hover:text-purple-700 focus-visible:underline">{label}</Link></li>)}
     </ul>
 );
 
@@ -71,9 +53,34 @@ const Footer = () => {
                 <div className="grid gap-x-8 gap-y-5 sm:grid-cols-2 sm:gap-y-7 xl:grid-cols-5">
                     <div className="sm:col-span-2">
                         <h2 className="mb-2 text-lg font-semibold sm:mb-4">Services</h2>
-                        <div className="grid gap-4 sm:grid-cols-2 sm:gap-6 xl:gap-8">{services.map((links, index) => <FooterLinks key={index} links={links} service />)}</div>
+                        <div className="grid gap-6 sm:grid-cols-2 xl:gap-8">
+                            {[serviceMenuGroups.slice(0, 2), serviceMenuGroups.slice(2)].map((groups, index) => (
+                                <div key={index} className="space-y-6">
+                                    {groups.map((group) => (
+                                        <div key={group.title}>
+                                            <h3 className="mb-2 text-sm font-semibold">{group.title}</h3>
+                                            <FooterLinks links={group.items.map(([label, slug]) => [label, `/services/${slug}`])} />
+                                        </div>
+                                    ))}
+                                </div>
+                            ))}
+                        </div>
                     </div>
-                    {columns.map(({ title, links }) => <div key={title}><h2 className="mb-2 text-lg font-semibold sm:mb-4">{title}</h2><FooterLinks links={links} /></div>)}
+                    {columns.map(({ title, links, groups }) => (
+                        <div key={title}>
+                            <h2 className="mb-2 text-lg font-semibold sm:mb-4">{title}</h2>
+                            {groups ? (
+                                <div className="space-y-6">
+                                    {groups.map((group) => (
+                                        <div key={group.title}>
+                                            <h3 className="mb-2 text-sm font-semibold">{group.title}</h3>
+                                            <FooterLinks links={group.items.map(([label, path]) => [label, path.startsWith("/") ? path : `/solutions/${path}`])} />
+                                        </div>
+                                    ))}
+                                </div>
+                            ) : <FooterLinks links={links} />}
+                        </div>
+                    ))}
                 </div>
                 <div className="mt-14 flex flex-col justify-between gap-8 lg:mt-20 lg:flex-row lg:items-end">
                     <div className="w-full max-w-120">
@@ -90,13 +97,13 @@ const Footer = () => {
                             {status && <p role="status" className="mt-2 text-xs text-green-700">{status}</p>}
                         </form>
                     </div>
-                    <div className="space-y-4">
-                        <a href={`mailto:${contactEmail}`} className="text-sm hover:text-purple-700 hover:underline">{contactEmail}</a>
                     <div className="flex flex-wrap items-center gap-3" aria-label="Social links">
+                        <a href={`mailto:${contactEmail}`} aria-label={`Email ${contactEmail}`} title={contactEmail} className="flex size-11 items-center justify-center rounded-full bg-[#d9d9d9] text-[#383838] transition-colors hover:bg-purple-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4">
+                            <Mail aria-hidden="true" className="size-5" />
+                        </a>
                         {socialLinks.map(({ name, href }) => <a key={name} href={href} target="_blank" rel="noopener noreferrer" aria-label={`${name} (opens in a new tab)`} className="flex size-11 items-center justify-center rounded-full bg-[#d9d9d9] text-[#383838] transition-colors hover:bg-purple-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4">
                             <SocialIcon name={name} />
                         </a>)}
-                    </div>
                     </div>
                 </div>
             </div>

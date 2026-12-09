@@ -201,43 +201,43 @@ export const servicesContent = {
     cards: [
         {
             id: 1,
-            title: "AI Transformation",
+            title: "Software Engineering & AI",
             description:
-                "Drive measurable business value with scalable AI capabilities across GenAI, Predictive AI, ML, and automation.",
+                "Build custom software, web and mobile applications, and AI-powered products that automate work and scale with your business.",
             image: service_card_1,
             path: "/services/ai-transformation",
         },
         {
             id: 2,
-            title: "Cloud Solutions",
+            title: "Digital Marketing & Growth",
             description:
-                "From cloud migration to optimisation, we create secure, scalable environments that improve agility and reduce complexity.",
+                "Grow your reach with SEO, AI search optimisation, social media, paid campaigns, and creative content that connects with your audience.",
             image: service_card_2,
             path: "/services/cloud-solutions",
         },
         {
             id: 3,
-            title: "Digital Strategy",
+            title: "Digital Commerce",
             description:
-                "We bring strategy, design, and technology into one connected approach to modernise systems and customer journeys.",
+                "Launch and grow your online business with e-commerce development, store and marketplace management, marketing, and commerce automation.",
             image: service_card_3,
             path: "/services/digital-strategy",
         },
         {
             id: 4,
-            title: "Data & Analytics",
+            title: "Managed IT Services",
             description:
-                "Organise, analyse, and activate your data to uncover insights faster and make better business decisions.",
+                "Keep your business running with dependable IT support, infrastructure management, cloud and network services, and cybersecurity.",
             image: service_card_4,
             path: "/services/data-analytics",
         },
         {
             id: 5,
-            title: "Cyber Security",
+            title: "Cloud Solutions",
             description:
-                "Protect your enterprise infrastructure with advanced threat monitoring and multi-layer security protocols.",
+                "From cloud migration to optimisation, we create secure, scalable environments that improve agility and reduce complexity.",
             image: service_card_2,
-            path: "/services/cyber-security",
+            path: "/services/cloud-solutions",
         },
     ],
 };

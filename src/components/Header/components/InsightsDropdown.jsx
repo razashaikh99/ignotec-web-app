@@ -3,20 +3,7 @@ import { ArrowRight } from "lucide-react";
 import Button from "../../Button";
 import { featureCard3 } from "../../../assets/images";
 
-const groups = [
-    { title: "Knowledge Centre", items: [
-        ["Blogs & Articles", "/insights/blogs"],
-        ["Technology Insights", "/insights/technology"],
-        ["Research & Reports", "/insights/research-reports"],
-        ["Guides & E-Books", "/insights/guides-ebooks"],
-    ] },
-    { title: "Experience & Updates", items: [
-        ["Case Studies", "/case-studies"],
-        ["Success Stories", "/insights/success-stories"],
-        ["News & Announcements", "/insights/news"],
-        ["Events & Webinars", "/insights/events-webinars"],
-    ] },
-];
+import { insightMenuGroups as groups } from "../../../config/insightMenu";
 
 const InsightsDropdown = ({ mobile = false, onNavigate }) => (
     <div className={mobile ? "space-y-3 rounded-lg bg-white p-4" : "grid grid-cols-[28%_1fr] bg-white text-black shadow-xl"}>
