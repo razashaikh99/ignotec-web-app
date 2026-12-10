@@ -1,27 +1,29 @@
-import { careerBg, featureCard1, featureCard2, featureCard3, featureCard4, featureCard5, featureCard6, featureCard7, heroSlide1, heroSlide2, heroSlide3, service_card_1, service_card_2, service_card_3, service_card_4 } from "../assets/images";
-import { microsoft, temenos, sap, ibm, salesforce, oracle, redhat, servicenow, aws } from "../assets/images";
+import { careerBg, featureCard1, featureCard2, featureCard3, featureCard4, featureCard5, featureCard6, featureCard7, heroSlide1, heroSlide2, service_card_1, service_card_2, service_card_3, service_card_4 } from "../assets/images";
+import heroVideo from "../assets/videos/global-sldier-video.mp4";
+import { aws } from "../assets/images";
 
 export const partnersContent = {
-    title: "Built on strong technology alliances",
-    description: "We partner with the world’s leading technology providers to deliver high-impact services that help enterprises transform, scale, and create lasting business value.",
-    buttonText: "VIEW ALL PARTNERS",
-    buttonPath: "/startup-enablement/partners",
+    title: "Powered by Modern Technology",
+    description: "We leverage modern development frameworks, cloud platforms and intelligent technologies to build secure, scalable and future-ready digital solutions.",
+    buttonText: "EXPLORE OUR TECHNOLOGIES",
+    buttonPath: "/technologies",
     partners: [
-        { id: "microsoft", name: "Microsoft", image: microsoft },
-        { id: "temenos", name: "Temenos", image: temenos },
-        { id: "sap", name: "SAP", image: sap },
-        { id: "ibm", name: "IBM", image: ibm },
-        { id: "salesforce", name: "Salesforce", image: salesforce },
-        { id: "oracle", name: "Oracle", image: oracle },
-        { id: "redhat", name: "Red Hat", image: redhat },
-        { id: "servicenow", name: "ServiceNow", image: servicenow },
+        { id: "react", name: "React", icon: "react", color: "#087ea4" },
+        { id: "nextjs", name: "Next.js", icon: "nextjs", color: "#111111" },
+        { id: "nodejs", name: "Node.js", icon: "nodejs", color: "#43853d" },
+        { id: "python", name: "Python", icon: "python", color: "#3776ab" },
+        { id: "dotnet", name: ".NET", icon: "dotnet", color: "#512bd4" },
+        { id: "postgresql", name: "PostgreSQL", icon: "postgresql", color: "#4169e1" },
         { id: "aws", name: "AWS", image: aws },
+        { id: "azure", name: "Microsoft Azure", icon: "azure", color: "#0078d4" },
+        { id: "shopify", name: "Shopify", icon: "shopify", color: "#5e8e3e" },
     ],
 };
 
 export const careersContent = {
-    title: "Where careers take shape",
-    description: "Build meaningful work with a team that values growth, collaboration, and real impact.",
+    label: "CAREERS AT IGNOTEC",
+    title: "Build Your Future. Shape What's Next.",
+    description: "Explore opportunities to innovate, collaborate and create meaningful digital experiences with Ignotec.",
     buttonText: "EXPLORE CAREERS",
     buttonPath: "/careers",
     image: careerBg,
@@ -57,138 +59,132 @@ export const navItems = [
 export const heroSlides = [
     {
         id: 1,
-        title: "Empowering Businesses with Nextgen Solutions",
+        category: "Technology & Business Transformation",
+        title: "Engineering Technology for a Smarter Tomorrow",
         description:
-            "Architecting high-performance digital solutions tailored to bridge the gap between where your business is today and where technology can take it tomorrow.",
-        buttonText: "Our Solutions",
-        buttonPath: "/solutions",
+            "Transform your business with scalable software, artificial intelligence and integrated digital solutions built for sustainable growth.",
+        buttonText: "Explore Our Services",
+        buttonPath: "/services",
+        video: heroVideo,
         image: heroSlide1,
     },
     {
         id: 2,
-        title: "Personalized Software Development for Your Business",
+        category: "AI & Automation",
+        title: "Transforming Businesses with AI & Intelligent Automation",
         description:
-            "We build scalable digital products designed around your unique business requirements and growth objectives.",
-        buttonText: "Our Services",
-        buttonPath: "/services",
+            "Simplify complex operations, enhance productivity and unlock new opportunities with AI-powered applications and intelligent business automation.",
+        buttonText: "Explore AI Solutions",
+        buttonPath: "/services/ai-business-automation",
         image: heroSlide2,
     },
     {
         id: 3,
-        title: "Transforming Ideas into Digital Experiences",
+        category: "Digital Growth & Commerce",
+        title: "Building Digital Experiences. Driving Business Growth.",
         description:
-            "Combining strategy, technology, and innovation to create digital experiences that move businesses forward.",
-        buttonText: "Explore More",
-        buttonPath: "/about",
-        image: heroSlide3,
+            "Connect with your customers, strengthen your digital presence and scale your business through performance-driven marketing and digital commerce.",
+        buttonText: "Discover Growth Solutions",
+        buttonPath: "/services/ppc-performance-marketing",
+        image: heroSlide1,
     },
 ];
 
 export const featuredInsights = [
     {
         id: 1,
-        type: "NEWSROOM",
-        title: "Transforming businesses through next-generation digital solutions",
+        type: "Technology Insights",
+        title: "The Future of AI-Driven Digital Transformation",
         description:
-            "Discover how our technology solutions help organizations accelerate transformation, improve performance, and create meaningful digital experiences.",
+            "Discover how artificial intelligence, intelligent automation and modern digital technologies are transforming business operations, improving efficiency and enabling sustainable enterprise growth.",
         image: featureCard1,
         path: "/insights/digital-transformation",
     },
     {
         id: 2,
-        type: "NEWSROOM",
-        title: "Building intelligent solutions for modern enterprises",
+        type: "Software Engineering",
+        title: "Building Scalable Software for Modern Businesses",
         description:
-            "Empowering organizations with scalable technology and intelligent platforms designed to solve complex business challenges.",
+            "Explore how custom software development, modern architectures and cloud-native technologies help businesses build secure, scalable and high-performance digital solutions.",
         image: featureCard2,
         path: "/insights/intelligent-solutions",
     },
     {
         id: 3,
-        type: "INSIGHTS",
-        title: "Leveraging generative AI and data analytics for sustainable growth",
+        type: "Artificial Intelligence",
+        title: "AI Agents: Transforming Business Operations",
         description:
-            "Explore how artificial intelligence and advanced analytics can unlock new opportunities and drive smarter business decisions.",
+            "Discover how AI agents, generative AI and intelligent automation can streamline workflows, enhance decision-making and improve operational efficiency across industries.",
         image: featureCard3,
         path: "/insights/generative-ai",
     },
     {
         id: 4,
-        type: "CASE STUDY",
-        title: "Transforming IT service management for a global enterprise",
+        type: "Digital Marketing",
+        title: "The Future of Search: SEO, AEO & GEO",
         description:
-            "See how modern digital platforms can streamline operations, improve efficiency, and deliver better customer experiences.",
+            "Explore how search engine optimisation, answer engine optimisation and generative engine optimisation help businesses strengthen visibility across traditional and AI-powered search platforms.",
         image: featureCard4,
         path: "/case-study/it-transformation",
     },
     {
         id: 5,
-        type: "INSIGHTS",
-        title: "Building scalable cloud platforms for growing businesses",
+        type: "Cloud & IT",
+        title: "Building Secure and Resilient IT Infrastructure",
         description:
-            "Explore how flexible cloud architecture helps teams launch faster, manage costs, and adapt to changing business needs.",
+            "Discover how cloud computing, cybersecurity and managed IT services help businesses strengthen infrastructure, protect critical data and maintain operational continuity.",
         image: featureCard5,
         path: "/insights/scalable-cloud-platforms",
     },
     {
         id: 6,
-        type: "NEWSROOM",
-        title: "Connecting strategy and design to create better digital products",
+        type: "Digital Commerce",
+        title: "The Next Era of Intelligent E-Commerce",
         description:
-            "Discover how collaboration between designers and developers brings useful, intuitive digital experiences to life.",
+            "Explore how AI-powered commerce, omnichannel strategies and intelligent automation are reshaping online shopping experiences, customer engagement and sustainable e-commerce growth.",
         image: featureCard6,
         path: "/insights/digital-product-design",
     },
     {
         id: 7,
-        type: "CASE STUDY",
-        title: "Modernizing an online store for a seamless customer journey",
+        type: "Business Automation",
+        title: "Automating Workflows for Smarter Business Growth",
         description:
-            "Follow a sample retail transformation that connects product discovery, checkout, and order management in one experience.",
+            "Learn how intelligent workflow automation, integrated business systems and AI-powered tools can reduce manual processes, improve productivity and accelerate business growth.",
         image: featureCard7,
         path: "/case-study/e-commerce-modernization",
     },
     {
         id: 8,
-        type: "INSIGHTS",
-        title: "Turning business data into actionable insights with analytics",
+        type: "Digital Products",
+        title: "How SaaS Is Reshaping the Future of Business",
         description:
-            "Learn how clear dashboards and connected data can help teams track performance and make informed decisions.",
+            "Discover how cloud-based software, scalable SaaS platforms and innovative digital products enable businesses to modernise operations, improve accessibility and adapt to changing demands.",
         image: featureCard3,
         path: "/insights/business-data-analytics",
     },
 ];
 
 export const statisticsContent = {
-    title: "From digital change to AI-powered advantage",
+    title: "Transforming Businesses Through Technology, Intelligence & Innovation",
     description:
-        "We help enterprises reimagine how they work, serve, and grow with AI-led transformation that turns complexity into clarity and ambition into measurable progress.",
+        "Ignotec brings together software engineering, artificial intelligence, digital marketing, digital commerce and managed IT services to help businesses simplify operations, strengthen digital capabilities and achieve sustainable growth.",
 
     stats: [
         {
             id: 1,
-            value: "8500+",
-            label: "Changemakers driving revolution",
+            value: "4",
+            label: "Integrated Service Divisions",
         },
         {
             id: 2,
-            value: "16+",
-            label: "Countries with our presence and clientele",
+            value: "20",
+            label: "Specialised Service Areas",
         },
         {
             id: 3,
-            value: "300+",
-            label: "Active clients across the globe",
-        },
-        {
-            id: 4,
-            value: "25+",
-            label: "Years of industry experience",
-        },
-        {
-            id: 5,
-            value: "1000+",
-            label: "Successful projects delivered worldwide",
+            value: "10",
+            label: "Target Industry Sectors",
         },
     ],
 };
@@ -203,7 +199,7 @@ export const servicesContent = {
             id: 1,
             title: "Software Engineering & AI",
             description:
-                "Build custom software, web and mobile applications, and AI-powered products that automate work and scale with your business.",
+                "Build scalable software, web and mobile applications, SaaS platforms and intelligent AI-powered automation tailored to your business needs.",
             image: service_card_1,
             path: "/services/ai-transformation",
         },
@@ -211,7 +207,7 @@ export const servicesContent = {
             id: 2,
             title: "Digital Marketing & Growth",
             description:
-                "Grow your reach with SEO, AI search optimisation, social media, paid campaigns, and creative content that connects with your audience.",
+                "Accelerate business growth through SEO, AI search optimisation, social media marketing, paid advertising and data-driven creative strategies.",
             image: service_card_2,
             path: "/services/cloud-solutions",
         },
@@ -219,7 +215,7 @@ export const servicesContent = {
             id: 3,
             title: "Digital Commerce",
             description:
-                "Launch and grow your online business with e-commerce development, store and marketplace management, marketing, and commerce automation.",
+                "Launch, manage and scale your online business with e-commerce development, marketplace management and intelligent commerce automation.",
             image: service_card_3,
             path: "/services/digital-strategy",
         },
@@ -227,7 +223,7 @@ export const servicesContent = {
             id: 4,
             title: "Managed IT Services",
             description:
-                "Keep your business running with dependable IT support, infrastructure management, cloud and network services, and cybersecurity.",
+                "Keep your business secure and connected with professional IT helpdesk support, infrastructure management, cloud services and cybersecurity.",
             image: service_card_4,
             path: "/services/data-analytics",
         },

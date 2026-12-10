@@ -13,7 +13,7 @@ const styles = {
 const BlogFilterSelect = ({ id, label, placeholder, options, value, onChange }) => {
     const choices = [{ value: "", label: placeholder }, ...options.map((option) => ({ value: option, label: option }))];
     return (
-        <div className="min-w-0 lg:w-56">
+        <div className="min-w-0 lg:w-44">
             <label className="sr-only" htmlFor={id}>{label}</label>
             <Select inputId={id} instanceId={id} options={choices} value={choices.find((choice) => choice.value === value)}
                 onChange={(option) => onChange(option?.value || "")} isSearchable={false} styles={styles} />

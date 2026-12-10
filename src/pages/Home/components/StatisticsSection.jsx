@@ -30,7 +30,8 @@ const StatisticsSection = () => {
                     slidesPerView={1}
                     spaceBetween={24}
                     slidesPerGroup={1}
-                    loop={true}
+                    rewind
+                    watchOverflow
                     speed={1000}
                     autoplay={{
                         delay: 3000,

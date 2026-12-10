@@ -23,7 +23,7 @@ const FeatureCard = ({ item }) => {
 
                 {/* Content */}
                 <div className="p-6">
-                    <Text className="text-xs font-medium tracking-[0.18em] text-white/60">{item.type}</Text>
+                    <Text className="text-xs font-medium tracking-[0.18em] text-white/60 uppercase">{item.type}</Text>
 
                     <Text as="h3" className="mt-4 text-base leading-7 font-semibold text-white">
                         {item.title}
@@ -37,7 +37,7 @@ const FeatureCard = ({ item }) => {
             {/* Hover Content */}
             <div className="absolute inset-0 z-10 flex translate-y-8 flex-col justify-between p-6 opacity-0 transition-all delay-100 duration-500 group-hover:translate-y-0 group-hover:opacity-100">
                 <div>
-                    <Text className="text-xs font-semibold tracking-[0.18em] text-white/80">{item.type}</Text>
+                    <Text className="text-xs font-semibold tracking-[0.18em] text-white/80 uppercase">{item.type}</Text>
 
                     <Text as="h3" className="mt-5 text-lg leading-8 font-semibold text-white">
                         {item.title}

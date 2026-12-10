@@ -8,6 +8,7 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 import { heroSlides } from "../../../config";
+import HeroVideo from "./HeroVideo";
 
 const HeroSection = () => {
     return (
@@ -36,6 +37,7 @@ const HeroSection = () => {
                                 backgroundImage: `url(${item.image})`,
                             }}
                         >
+                            {item.video && <HeroVideo src={item.video} poster={item.image} />}
                             {/* Dark Overlay */}
                             <div className="absolute inset-0 bg-black/35" />
 
@@ -45,6 +47,7 @@ const HeroSection = () => {
                             {/* Content */}
                             <div className="relative mx-auto flex h-full max-w-360 items-center px-6 pt-22 pb-24 lg:px-14 lg:pb-0">
                                 <div className="max-w-180">
+                                    <Text className="mb-4 text-xs font-medium tracking-wider text-white/80 uppercase sm:text-sm">{item.category}</Text>
                                     <Text
                                         as="h1"
                                         className="leading-tight font-semibold text-white text-3xl md:text-5xl"

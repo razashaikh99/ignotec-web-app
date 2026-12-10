@@ -15,7 +15,7 @@ const ServiceCard = ({ item }) => {
 
                 <Text className="mt-3 text-sm leading-snug text-black lg:text-base">{item.description}</Text>
 
-                <Button to={item.path} variant="text" iconClassName="size-3.5" className="mt-3">
+                <Button to={item.path} variant="text" iconClassName="size-3.5" className="mt-3 pl-0!">
                     LEARN MORE
                 </Button>
             </div>

@@ -10,7 +10,6 @@ export const footerColumns = [
             ["Start Here", "/"],
             ["Who we are", "/about"],
             ["Career", "/careers"],
-            ["Blogs", "/insights/blogs"],
             ["Gizmo", "/gizmo"],
             ["Connect With Us", "/contact"],
         ],

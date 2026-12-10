@@ -14,7 +14,7 @@ export default function useBlogsSection() {
         (post) =>
             (!filters.industry || post.industry === filters.industry) &&
             (!filters.topic || post.topic === filters.topic) &&
-            `${post.title} ${post.industry} ${post.topic}`
+            `${post.title} ${post.industry} ${post.topic} ${post.excerpt} ${post.sourceName} ${(post.keywords || []).join(" ")}`
                 .toLowerCase()
                 .includes(filters.query.trim().toLowerCase()),
     );

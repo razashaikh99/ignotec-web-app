@@ -96,7 +96,7 @@ Valid contact submissions print a trimmed payload to the browser console, includ
 
 ## Current Limitations
 
-- The registered pages are `/`, `/contact`, and `/insights/blogs`. Unmatched routes redirect to the home page.
+- The registered pages are `/`, `/contact`, `/insights/blogs`, and `/insights/blogs/:slug` (original Ignotec guides). Unmatched routes redirect to the home page.
 - Some content is sample data.
 - Enquiry delivery, newsletter subscription, search, and language switching still need service integrations or implementation.
 
@@ -108,3 +108,11 @@ yarn preview
 ```
 
 Deploy the generated `dist/` directory to a static hosting provider. When adding additional client-side pages, configure the host to serve `index.html` for application routes so direct visits and refreshes work with `BrowserRouter`.
+
+## Blog catalogue
+
+`src/config/blogGuides.js` contains 12 original Ignotec guides. `src/config/blogResources.json` contains a snapshot of 152 publicly listed article titles and source links: Expando (103), Digital Minds (43), and Digital Marketing Agency (6). External articles remain on their publishers' websites; their bodies and images are not republished. Review these references periodically because source URLs can change.
+
+The build generates readable HTML for the blog index and each original guide, plus `dist/blog-sitemap.xml`. Serve these generated files before the SPA fallback. Submit `/blog-sitemap.xml` to your search tooling, or reference it from your deployment's main sitemap. Canonical URLs default to `https://ignotec.com`; set `VITE_SITE_URL` at build time when deploying to a different production origin. Metadata, BlogPosting structured data, visible FAQs and internal links describe the original content; they do not guarantee search or AI citations. External references are excluded from Ignotec's sitemap.
+
+Validate the generated blog catalogue after building with `node --test scripts/blog-content.test.mjs`.
