@@ -16,6 +16,32 @@
   --color-blue-light: #2196D3;
   --color-sky-blue: #56BEE8;
   --color-border: #1B3A8A1F;
+
+  --color-ink: #111;
+  --color-header-active: #111117;
+  --color-contact-hero: #230655;
+  --color-brand-copy: #304971;
+  --color-social-ink: #383838;
+  --color-footer-ink: #626873;
+  --color-blogs-background: #080714;
+  --color-menu-title: #182b4e;
+  --color-cta: #272b40;
+  --color-social-background: #d9d9d9;
+  --color-newsletter-background: #e3e3e3;
+  --color-services-gradient: #e4d4e8;
+  --color-footer-background: #ededed;
+  --color-footer-legal: #eef0f2;
+  --color-menu-background: #f3f3f3;
+  --color-partners-background: #f8f8f8;
+  --color-contact-background: #faf9fc;
+  --color-blog-card: #101028;
+  --color-feature-card: #171717;
+  --color-blog-ink: #202020;
+  --color-cta-ink: #303030;
+  --color-blog-date: #f15b35;
+  --color-feature-gradient-start: #dd796e;
+  --color-feature-gradient-middle: #d55a91;
+  --color-feature-gradient-end: #bd3aa4;
 }
 
 @utility container {

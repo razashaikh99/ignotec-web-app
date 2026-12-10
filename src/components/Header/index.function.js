@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 const useHeader = () => {
-
-    const [isMenuOpen, setIsMenuOpen] = useState(false);
     const headerRef = useRef(null);
+    const [isMenuOpen, setIsMenuOpen] = useState(false);
+    const [activeDropdown, setActiveDropdown] = useState(null);
+    const [activeMobileDropdown, setActiveMobileDropdown] = useState(null);
 
     const handleToggleMenu = () => {
         setIsMenuOpen((prev) => !prev);
@@ -30,12 +31,30 @@ const useHeader = () => {
         };
     }, [isMenuOpen, handleCloseMenu]);
 
+    const closeDropdown = () => setActiveDropdown(null);
+    const toggleMobileDropdown = (path) => {
+        setActiveMobileDropdown((active) => (active === path ? null : path));
+    };
+
+    const handleKeyDown = (event) => {
+        if (event.key === "Escape") {
+            closeDropdown();
+            handleCloseMenu();
+        }
+    };
+
     return {
+        activeDropdown,
+        openDropdown: setActiveDropdown,
+        closeDropdown,
+        activeMobileDropdown,
+        toggleMobileDropdown,
+        handleKeyDown,
         headerRef,
         isMenuOpen,
         handleToggleMenu,
         handleCloseMenu,
     };
-}
+};
 
 export default useHeader;

@@ -4,7 +4,7 @@ A responsive software house portfolio built with React, recreating Ignotec's exi
 
 The website showcases services, industry solutions, insights, technology partners, and career opportunities, with an enquiry form for prospective clients.
 
-> **Status:** Frontend migration in progress. The home page is implemented; additional pages and backend integrations are still to be built.
+> **Status:** Frontend migration in progress. Home, Contact and the Blogs listing are implemented. Additional pages and backend integrations are pending.
 
 ## Features
 
@@ -23,7 +23,7 @@ The website showcases services, industry solutions, insights, technology partner
 | --- | --- |
 | UI | React 19, JavaScript / JSX |
 | Build tooling | Vite 8 |
-| Styling | Tailwind CSS 4, Space Grotesk |
+| Styling | Tailwind CSS 4, Plus Jakarta Sans |
 | Routing | React Router 7 |
 | Carousels | Swiper |
 | Country selection | React Select, Country Flag Icons |
@@ -52,35 +52,32 @@ Open the local URL printed by Vite in your terminal. No environment variables ar
 | `yarn build` | Generate the production build in `dist/` |
 | `yarn preview` | Preview the production build locally |
 | `yarn lint` | Run ESLint across the project |
-| `node --test src/pages/Home/components/contactValidation.test.js` | Run contact validation and payload tests |
+| `node --test src/validations_schemas/contact_validation_schema.test.js` | Run contact validation and payload tests |
 
 ## Project Structure
 
 ```text
 src/
-├── assets/images/          # Site images, partner logos, and image exports
-├── components/
-│   ├── Button/            # Shared button and link variants
-│   ├── Header/
-│   │   └── components/    # Mega menus and mobile accordion
-│   ├── Footer/            # Footer navigation and subscription preview
-│   └── Wrapper/           # Shared header, page content, and footer layout
-├── config/index.js        # Home page copy, cards, statistics, and partners
-├── pages/Home/
-│   ├── components/        # Home sections, reusable cards, and form validation
-│   └── index.jsx          # Home page section composition
-├── routes/index.jsx       # Client-side route definitions
-├── index.css              # Tailwind theme, global styles, and animations
-└── main.jsx               # Application entry point
+├── assets/images/          # WebP site imagery and named exports
+├── components/             # Shared UI, navigation, contact form, and layout
+├── config/                 # Page content, navigation, footer, and cards
+├── pages/                  # Home, Contact, and Blogs with page-specific sections
+├── router/index.jsx        # Client-side route definitions
+├── utils/                  # Shared page setup
+├── validations_schemas/    # Form validation, normalization, and tests
+├── index.css               # Tailwind theme, global styles, and animations
+└── main.jsx                # Application entry point
 ```
 
 ## Content and Styling
 
 - Edit home page copy and card data in `src/config/index.js`.
-- Add images to `src/assets/images/` and export them from its `index.js`.
+- Add raster images as WebP to `src/assets/images/` and export them from its `index.js`.
+- Keep state and handlers in the component or page's `index.function.js` and render them from `index.jsx`.
+- Use the shared `Text`, `InputField`, `ErrorText`, and `SectionContainer` components for recurring markup.
 - Manage fonts and theme tokens in `src/index.css`; the Google Fonts stylesheet is linked in `index.html`.
 - Use `src/components/Button/` for consistent uppercase text, padding, and rounded button styling. It supports internal links, external links, click handlers, variants, and optional icons.
-- Add new pages to `src/routes/index.jsx` and update the relevant navigation destinations.
+- Add new pages to `src/router/index.jsx` and update the relevant navigation destinations.
 
 ## Form Behavior
 
@@ -95,12 +92,12 @@ Valid contact submissions print a trimmed payload to the browser console, includ
 - The contact form and its dependencies load when the section approaches the viewport.
 - Below-the-fold images use lazy loading.
 - Country flags load as separate SVG assets instead of one stylesheet containing all flags.
-- The careers banner uses an optimized image while retaining the original asset in the source directory.
+- Site illustrations and logos use WebP. The favicon and country flags are SVG icons.
 
 ## Current Limitations
 
-- Only `/` is registered as a page. Unmatched routes redirect to the home page, including navigation destinations that have not been implemented yet.
-- Some content is sample data, and social icons currently use placeholder internal routes pending verified company URLs.
+- The registered pages are `/`, `/contact`, and `/insights/blogs`. Unmatched routes redirect to the home page.
+- Some content is sample data.
 - Enquiry delivery, newsletter subscription, search, and language switching still need service integrations or implementation.
 
 ## Production Build
