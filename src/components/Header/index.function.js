@@ -5,8 +5,18 @@ const useHeader = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [activeDropdown, setActiveDropdown] = useState(null);
     const [activeMobileDropdown, setActiveMobileDropdown] = useState(null);
+    const [isSearchOpen, setIsSearchOpen] = useState(false);
+    const [hasOpenedSearch, setHasOpenedSearch] = useState(false);
+    const openSearch = () => {
+        setActiveDropdown(null);
+        setIsMenuOpen(false);
+        setHasOpenedSearch(true);
+        setIsSearchOpen((previous) => !previous);
+    };
+    const closeSearch = useCallback(() => setIsSearchOpen(false), []);
 
     const handleToggleMenu = () => {
+        closeSearch();
         setIsMenuOpen((prev) => !prev);
     };
 
@@ -38,14 +48,19 @@ const useHeader = () => {
 
     const handleKeyDown = (event) => {
         if (event.key === "Escape") {
+            closeSearch();
             closeDropdown();
             handleCloseMenu();
         }
     };
 
     return {
+        isSearchOpen,
+        hasOpenedSearch,
+        openSearch,
+        closeSearch,
         activeDropdown,
-        openDropdown: setActiveDropdown,
+        openDropdown: (path) => { closeSearch(); setActiveDropdown(path); },
         closeDropdown,
         activeMobileDropdown,
         toggleMobileDropdown,

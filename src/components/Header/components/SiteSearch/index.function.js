@@ -1,0 +1,75 @@
+import { useEffect, useRef, useState } from "react";
+import { blogArticles, blogPath } from "../../../../config/blogArticles";
+
+const pages = [
+    { title: "Start Here", path: "/", category: "Page" },
+    { title: "Connect With Us", path: "/contact", category: "Page", keywords: "contact enquiry email" },
+    { title: "Blogs & Articles", path: "/insights/blogs", category: "Page", keywords: "insights technology" },
+    ...blogArticles.map((guide) => ({
+        title: guide.title,
+        path: blogPath(guide),
+        category: guide.topic,
+        keywords: `${guide.excerpt} ${guide.keywords.join(" ")}`,
+    })),
+];
+
+export default function useSiteSearch(isOpen, onClose) {
+    const [query, setQuery] = useState("");
+    const inputRef = useRef(null);
+    const dialogRef = useRef(null);
+    const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const results = terms.length ? pages.filter((page) => {
+        const text = `${page.title} ${page.category} ${page.keywords || ""}`.toLowerCase();
+        return terms.every((term) => text.includes(term));
+    }) : [];
+
+    useEffect(() => {
+        if (!isOpen) return;
+        const previousFocus = document.activeElement;
+        // Keep the original header interactive; only the covered page is inert.
+        const background = [...document.querySelectorAll("#root main, #root footer")];
+        const previousInert = background.map((element) => element.inert);
+        const previousOverflow = document.body.style.overflow;
+        const previousGutter = document.documentElement.style.scrollbarGutter;
+        background.forEach((element) => { element.inert = true; });
+        document.documentElement.style.scrollbarGutter = "stable";
+        document.body.style.overflow = "hidden";
+        const frame = requestAnimationFrame(() => inputRef.current?.focus({ preventScroll: true }));
+        const handleKeyDown = (event) => {
+            if (event.key === "Escape") {
+                event.preventDefault();
+                onClose();
+            }
+            if (event.key !== "Tab") return;
+            const controls = [...document.querySelectorAll('#root header a[href], #root header button:not([disabled]), #site-search a[href], #site-search button:not([disabled]), #site-search input')]
+                .filter((element) => !element.closest("[inert]") && element.getClientRects().length);
+            const first = controls[0];
+            const last = controls[controls.length - 1];
+            if (event.shiftKey && document.activeElement === first) {
+                event.preventDefault(); last?.focus();
+            } else if (!event.shiftKey && document.activeElement === last) {
+                event.preventDefault(); first?.focus();
+            }
+        };
+        document.addEventListener("keydown", handleKeyDown);
+        return () => {
+            cancelAnimationFrame(frame);
+            document.removeEventListener("keydown", handleKeyDown);
+            document.body.style.overflow = previousOverflow;
+            document.documentElement.style.scrollbarGutter = previousGutter;
+            background.forEach((element, index) => { element.inert = previousInert[index]; });
+            const restoreTarget = previousFocus?.isConnected && previousFocus !== document.body && !previousFocus.closest("[inert]")
+                ? previousFocus
+                : document.querySelector('button[aria-controls="mobile-navigation"]');
+            restoreTarget?.focus({ preventScroll: true });
+        };
+    }, [isOpen, onClose]);
+
+    const submit = (event) => {
+        event.preventDefault();
+        inputRef.current?.focus();
+        if (terms.length) dialogRef.current.querySelector("[data-search-results] a")?.focus();
+    };
+
+    return { query, setQuery, inputRef, dialogRef, results, hasQuery: terms.length > 0, submit };
+}

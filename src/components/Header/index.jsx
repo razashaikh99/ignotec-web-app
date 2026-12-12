@@ -1,4 +1,5 @@
 import IconButton from "../IconButton";
+import { lazy, Suspense } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { ChevronDown, Globe, Menu, Search, X } from "lucide-react";
 
@@ -10,9 +11,14 @@ import MobileDropdown from "./components/MobileDropdown";
 import { navigationMenus } from "../../config/navigationMenus";
 import NavigationDropdown from "./components/NavigationDropdown";
 import DesktopDropdown from "./components/DesktopDropdown";
+const SiteSearch = lazy(() => import("./components/SiteSearch"));
 
 const Header = () => {
     const {
+        isSearchOpen,
+        hasOpenedSearch,
+        openSearch,
+        closeSearch,
         activeDropdown,
         openDropdown,
         closeDropdown,
@@ -29,7 +35,8 @@ const Header = () => {
         <header
             ref={headerRef}
             onKeyDown={handleKeyDown}
-            className={`absolute top-0 left-0 z-50 w-full border-b border-white/15 text-white backdrop-blur-sm ${activeDropdown ? "bg-header-active" : "bg-black/20"}`}
+            onClickCapture={(event) => { if (event.target.closest("a")) closeSearch(); }}
+            className={`${isSearchOpen ? "fixed" : "absolute"} top-0 left-0 z-50 w-full border-b border-white/15 text-white backdrop-blur-sm ${activeDropdown ? "bg-header-active" : isSearchOpen ? "bg-[#25293d]" : "bg-black/20"}`}
         >
             {/* Desktop Header */}
             <div className="mx-auto flex h-16 md:h-22 max-w-360 items-center justify-between px-6 lg:px-10 xl:px-14">
@@ -91,6 +98,10 @@ const Header = () => {
                     <div className="ml-8 flex h-22 items-center border-l border-white/15">
                         <IconButton
                             aria-label="Search"
+                            onClick={openSearch}
+                            aria-haspopup="dialog"
+                            aria-expanded={isSearchOpen}
+                            aria-controls={hasOpenedSearch ? "site-search" : undefined}
                             className="flex h-full w-16 cursor-pointer items-center justify-center border-r border-white/15 transition-colors hover:bg-white/10"
                             icon={Search}
                             iconClassName="size-5"
@@ -175,6 +186,10 @@ const Header = () => {
                     <div className="mt-6 flex items-center gap-3">
                         <IconButton
                             aria-label="Search"
+                            onClick={openSearch}
+                            aria-haspopup="dialog"
+                            aria-expanded={isSearchOpen}
+                            aria-controls={hasOpenedSearch ? "site-search" : undefined}
                             className="flex size-11 cursor-pointer items-center justify-center rounded-full border border-white/20"
                             icon={Search}
                             iconClassName="size-5"
@@ -189,6 +204,7 @@ const Header = () => {
                     </div>
                 </nav>
             </div>
+            {hasOpenedSearch && <Suspense fallback={null}><SiteSearch isOpen={isSearchOpen} onClose={closeSearch} /></Suspense>}
         </header>
     );
 };

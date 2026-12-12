@@ -33,8 +33,8 @@ const BlogsSection = () => {
             <SectionContainer>
                 <div className="mb-8 max-w-3xl">
                     <h2 className="text-2xl font-semibold text-slate-950">Ignotec guides & industry reading</h2>
-                    <p className="mt-3 text-sm leading-6 text-slate-600">Explore original Ignotec guides on technology and digital growth, plus articles from Expando, Digital Minds and Digital Marketing Agency. External articles open on their publisher's website; dates shown are the original publication dates.</p>
-                    <p className="mt-2 text-sm text-slate-500">12 Ignotec guides | 152 external articles</p>
+                    <p className="mt-3 text-sm leading-6 text-slate-600">Explore practical guides on technology and digital growth, alongside our source-attributed summaries of industry articles. Read every guide and brief here on Ignotec.</p>
+                    <p className="mt-2 text-sm text-slate-500">{blogsContent.posts.filter((post) => post.kind === "guide").length} Ignotec guides | {blogsContent.posts.filter((post) => post.kind === "brief").length} industry briefs</p>
                 </div>
                 <form
                     role="search"

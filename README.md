@@ -96,9 +96,9 @@ Valid contact submissions print a trimmed payload to the browser console, includ
 
 ## Current Limitations
 
-- The registered pages are `/`, `/contact`, `/insights/blogs`, and `/insights/blogs/:slug` (original Ignotec guides). Unmatched routes redirect to the home page.
+- The registered pages are `/`, `/contact`, `/insights/blogs`, and `/insights/blogs/:slug` (Ignotec guides and industry briefs). Unmatched routes redirect to the home page.
 - Some content is sample data.
-- Enquiry delivery, newsletter subscription, search, and language switching still need service integrations or implementation.
+- Enquiry delivery, newsletter subscription and language switching still need service integrations or implementation. Site search currently covers the available pages and blog catalogue locally.
 
 ## Production Build
 
@@ -111,8 +111,12 @@ Deploy the generated `dist/` directory to a static hosting provider. When adding
 
 ## Blog catalogue
 
-`src/config/blogGuides.js` contains 12 original Ignotec guides. `src/config/blogResources.json` contains a snapshot of 152 publicly listed article titles and source links: Expando (103), Digital Minds (43), and Digital Marketing Agency (6). External articles remain on their publishers' websites; their bodies and images are not republished. Review these references periodically because source URLs can change.
+`src/config/blogGuides.js` contains 12 original Ignotec guides. `src/config/blogResources.json` records 152 source articles: Expando (103), Digital Minds (43), and Digital Marketing Agency (6). Each source article now has a unique internal slug and an original, source-attributed overview and practical takeaway in `src/config/blogResourceSummaries.json`. These are editorial summaries, not copies of the publishers' full articles. Promotional claims, historical statistics and source awards are not represented as Ignotec's achievements.
 
-The build generates readable HTML for the blog index and each original guide, plus `dist/blog-sitemap.xml`. Serve these generated files before the SPA fallback. Submit `/blog-sitemap.xml` to your search tooling, or reference it from your deployment's main sitemap. Canonical URLs default to `https://ignotec.com`; set `VITE_SITE_URL` at build time when deploying to a different production origin. Metadata, BlogPosting structured data, visible FAQs and internal links describe the original content; they do not guarantee search or AI citations. External references are excluded from Ignotec's sitemap.
+`src/config/blogArticles.js` combines all 164 entries for cards, detail pages and site search. Every card opens `/insights/blogs/:slug` within Ignotec. Source names and original dates remain visible; source URLs are kept for provenance and structured data rather than card navigation. Related-guide links also stay internal.
+
+All blog images are committed as genuine WebP files in `public/images/blogs/`. The 151 available source images are downloaded locally; nine additional topic photographs support the original guides and the source article without a featured image. `blogLocalImages.json` supplies only local paths and credit names to the client. `blogImageCredits.json` records origins, byte sizes and hashes for editorial asset tracking. The application does not fetch article images from third-party hosts. Cards preserve source-banner proportions, and only images for visible cards load. The source-preparation and image-download scripts are manual editorial utilities and are never invoked by the build. The downloader converts PNG/JPG inputs with Sharp before saving; `node scripts/convert-blog-images.mjs` converts existing catalogue images and updates both manifests, validating dimensions and transparency before removing the originals.
+
+The build generates readable HTML for all 164 detail pages and the blog index, plus `dist/blog-sitemap.xml`. Serve these generated files before the SPA fallback. Submit `/blog-sitemap.xml` to your search tooling, or reference it from your deployment's main sitemap. Canonical URLs default to `https://ignotec.com`; set `VITE_SITE_URL` at build time when deploying to a different production origin. Summary structured data identifies the source article through `isBasedOn`; the source date is not assigned as an Ignotec publication date. Metadata and structured data do not guarantee search or AI citations.
 
 Validate the generated blog catalogue after building with `node --test scripts/blog-content.test.mjs`.
