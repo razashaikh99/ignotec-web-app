@@ -1,0 +1,83 @@
+export const serviceImages = {
+    hero: "/images/services/hero-ribbons.webp",
+    statement: "/images/services/approach-geometry.webp",
+    collaboration: "/images/services/software-team.webp",
+    experience: "/images/services/digital-experience.webp",
+    engineering: "/images/blogs/guide-software.webp",
+    team: "/images/blogs/guide-partner.webp",
+    search: "/images/blogs/guide-search.webp",
+    analytics: "/images/blogs/guide-analytics.webp",
+    commerce: "/images/blogs/guide-commerce.webp",
+    ai: "/images/blogs/guide-ai.webp",
+    cloud: "/images/blogs/guide-cloud.webp",
+    automation: "/images/blogs/guide-automation.webp",
+    strategy: "/images/blogs/guide-content.webp",
+};
+
+export const serviceTechnologies = {
+    react: { name: "React", color: "#087ea4" },
+    nextjs: { name: "Next.js", color: "#111111" },
+    nodejs: { name: "Node.js", color: "#43853d" },
+    python: { name: "Python", color: "#3776ab" },
+    postgresql: { name: "PostgreSQL", color: "#4169e1" },
+    wordpress: { name: "WordPress", color: "#21759b" },
+    shopify: { name: "Shopify", color: "#5e8e3e" },
+    woocommerce: { name: "WooCommerce", color: "#7f54b3" },
+    googleads: { name: "Google Ads", color: "#4285f4" },
+    analytics: { name: "Google Analytics", color: "#e37400" },
+    meta: { name: "Meta", color: "#0866ff" },
+    figma: { name: "Figma", color: "#a259ff" },
+    docker: { name: "Docker", color: "#2496ed" },
+    azure: { name: "Microsoft Azure", color: "#0078d4" },
+};
+
+export const serviceGroups = {
+    engineering: {
+        title: "Software Engineering & AI",
+        technologies: ["react", "nextjs", "nodejs", "python", "postgresql"],
+        technologyHeading: "Modern engineering. Thoughtfully connected.",
+        technologyDescription: "Technology choices follow your requirements, existing systems and the team's ability to maintain the result.",
+        statement: "Useful software starts with understanding the people who will use it. We connect thoughtful design with dependable engineering, one clear business outcome at a time.",
+        insightSlugs: ["custom-software-saas-development-roadmap", "technical-seo-react-business-websites", "ai-agents-workflow-automation"],
+        insightImages: ["engineering", "collaboration", "ai"],
+    },
+    marketing: {
+        title: "Digital Marketing & Growth",
+        technologies: ["googleads", "analytics", "meta", "wordpress", "figma"],
+        technologyHeading: "Connect your message, channels and measurement.",
+        technologyDescription: "A practical marketing stack supports useful content, coordinated campaigns and decisions based on relevant business outcomes.",
+        statement: "Growth means more than being seen. It means reaching the right people, answering their questions and creating a clear next step that your business can deliver on.",
+        insightSlugs: ["seo-aeo-geo-strategy-pakistan", "performance-marketing-roi-measurement", "content-brand-social-media-strategy"],
+        insightImages: ["search", "analytics", "strategy"],
+    },
+    commerce: {
+        title: "Digital Commerce",
+        technologies: ["shopify", "woocommerce", "wordpress", "react", "analytics"],
+        technologyHeading: "Commerce platforms that work around your operations.",
+        technologyDescription: "Connect the storefront to the practical details of payments, stock, fulfilment and customer support.",
+        statement: "A better commerce experience connects what customers see with what happens behind the scenes. Every product, payment and handover should have a clear path forward.",
+        insightSlugs: ["shopify-woocommerce-custom-commerce", "website-speed-conversion-user-experience", "crm-sales-operations-automation"],
+        insightImages: ["commerce", "analytics", "automation"],
+    },
+    it: {
+        title: "Managed IT Services",
+        technologies: ["azure", "docker", "python", "postgresql", "nodejs"],
+        technologyHeading: "A connected foundation for everyday business.",
+        technologyDescription: "Infrastructure and support decisions should make ownership, access, continuity and the next stage of growth easier to manage.",
+        statement: "Reliable technology is built through everyday care: clear ownership, tested recovery and practical support. We help make that work visible, organised and connected to your business.",
+        insightSlugs: ["managed-it-cloud-cybersecurity-basics", "crm-sales-operations-automation", "select-technology-marketing-partner"],
+        insightImages: ["cloud", "automation", "team"],
+    },
+};
+
+export const servicePageLabels = {
+    offerings: "OUR OFFERINGS",
+    statement: "THE IGNOTEC APPROACH",
+    insights: "Read our insights. Put new ideas into practice.",
+    faq: "Your questions, answered.",
+    ctaTitle: "How can we help you?",
+    ctaDescription: "Tell us what you want to improve. Let's find a practical way forward, together.",
+    ctaLabel: "Let's work together",
+    contactLabel: "Get in touch",
+    contactPath: "/contact",
+};

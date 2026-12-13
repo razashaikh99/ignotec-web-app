@@ -201,7 +201,7 @@ export const servicesContent = {
             description:
                 "Build scalable software, web and mobile applications, SaaS platforms and intelligent AI-powered automation tailored to your business needs.",
             image: service_card_1,
-            path: "/services/ai-transformation",
+            path: "/services/custom-software-development",
         },
         {
             id: 2,
@@ -209,7 +209,7 @@ export const servicesContent = {
             description:
                 "Accelerate business growth through SEO, AI search optimisation, social media marketing, paid advertising and data-driven creative strategies.",
             image: service_card_2,
-            path: "/services/cloud-solutions",
+            path: "/services/seo-ai-search-optimisation",
         },
         {
             id: 3,
@@ -217,7 +217,7 @@ export const servicesContent = {
             description:
                 "Launch, manage and scale your online business with e-commerce development, marketplace management and intelligent commerce automation.",
             image: service_card_3,
-            path: "/services/digital-strategy",
+            path: "/services/ecommerce-design-development",
         },
         {
             id: 4,
@@ -225,7 +225,7 @@ export const servicesContent = {
             description:
                 "Keep your business secure and connected with professional IT helpdesk support, infrastructure management, cloud services and cybersecurity.",
             image: service_card_4,
-            path: "/services/data-analytics",
+            path: "/services/it-infrastructure-management",
         },
         {
             id: 5,
@@ -233,7 +233,7 @@ export const servicesContent = {
             description:
                 "From cloud migration to optimisation, we create secure, scalable environments that improve agility and reduce complexity.",
             image: service_card_2,
-            path: "/services/cloud-solutions",
+            path: "/services/cloud-network-services",
         },
     ],
 };

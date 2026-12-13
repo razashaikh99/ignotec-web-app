@@ -1,11 +1,14 @@
 import { useEffect, useRef, useState } from "react";
 import { blogArticles, blogPath } from "../../../../config/blogArticles";
+import { servicePages } from "../../../../config/servicePages";
 
 const pages = [
     { title: "Start Here", path: "/", category: "Page" },
     { title: "Connect With Us", path: "/contact", category: "Page", keywords: "contact enquiry email" },
     { title: "Blogs & Articles", path: "/insights/blogs", category: "Page", keywords: "insights technology" },
     { title: "Careers at Ignotec", path: "/careers", category: "Page", keywords: "jobs roles teams hiring opportunities internship" },
+    { title: "Our services", path: "/services", category: "Page", keywords: "technology digital growth commerce managed IT" },
+    ...servicePages.map((service) => ({ title: service.name, path: `/services/${service.slug}`, category: "Service", keywords: service.summary })),
     ...blogArticles.map((guide) => ({
         title: guide.title,
         path: blogPath(guide),

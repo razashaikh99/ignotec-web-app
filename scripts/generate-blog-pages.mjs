@@ -21,6 +21,7 @@ async function page(path, title, description, body, schema, image) {
         .replace('<div id="root"></div>', `<div id="root"><main style="max-width:1000px;margin:5rem auto;padding:2rem;font-family:Arial,sans-serif;line-height:1.8">${body}</main></div>`);
     await mkdir("dist" + path, { recursive: true });
     await writeFile("dist" + path + "/index.html", html);
+    await writeFile("dist" + path + ".html", html);
 }
 for (const article of blogArticles) {
     const source = article.kind === "brief" ? `<aside><h2>Ignotec editorial summary</h2><p>Source: ${escape(article.sourceName)}. Original publication: <time datetime="${article.sourcePublishedAt}">${article.sourcePublishedAt}</time>. A source-based overview with Ignotec's practical perspective.</p></aside>` : "";

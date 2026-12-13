@@ -1,0 +1,26 @@
+[
+  {
+    "id": "hero-ribbons",
+    "path": "/images/services/hero-ribbons.webp",
+    "sourceUrl": "https://www.systemsltd.com/sites/default/files/2023-03/Rectangle%201_0.webp",
+    "bytes": 45066
+  },
+  {
+    "id": "approach-geometry",
+    "path": "/images/services/approach-geometry.webp",
+    "sourceUrl": "https://www.systemsltd.com/sites/default/files/2023-04/CASE%20STUDIES.webp",
+    "bytes": 18394
+  },
+  {
+    "id": "software-team",
+    "path": "/images/services/software-team.webp",
+    "sourceUrl": "https://www.systemsltd.com/sites/default/files/2023-03/shutterstock_753708262%201_0.webp",
+    "bytes": 41252
+  },
+  {
+    "id": "digital-experience",
+    "path": "/images/services/digital-experience.webp",
+    "sourceUrl": "https://www.systemsltd.com/sites/default/files/2023-03/shutterstock_753708262%201-1_0.webp",
+    "bytes": 41794
+  }
+]

@@ -1,0 +1,49 @@
+.service-page-hero {
+    min-height: clamp(40rem, 90svh, 62rem);
+    padding-top: clamp(11.5rem, 20svh, 16rem);
+    padding-bottom: 5rem;
+}
+
+.service-hero-band { height: clamp(20rem, 28vw, 27rem); }
+.service-hero-title { font-size: clamp(2.5rem, 5.6vw, 5.5rem); line-height: 1.17; }
+.service-hero-title > span:not(.sr-only) { text-wrap: balance; }
+.service-hero-eyebrow { animation: service-hero-enter 700ms 60ms both; }
+.service-hero-title { animation: service-hero-enter 950ms 120ms both; }
+.service-hero-button { animation: service-hero-enter 950ms 250ms both; }
+
+.service-page[data-motion="ready"] [data-service-reveal] {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 800ms ease, transform 850ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.service-page[data-motion="ready"] [data-service-reveal].is-revealed { opacity: 1; transform: translateY(0); }
+.service-feature-copy { animation: service-feature-enter 500ms both; }
+.service-feature-image { animation: service-feature-image-enter 800ms both; }
+.service-highlight-progress { width: 0; animation: service-highlight-progress 8000ms linear forwards; }
+
+@keyframes service-hero-enter {
+    from { opacity: 0; transform: translateX(24px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@keyframes service-feature-enter {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes service-feature-image-enter {
+    from { opacity: 0.45; transform: scale(1.035); }
+    to { opacity: 1; transform: scale(1); }
+}
+@keyframes service-highlight-progress { to { width: 100%; } }
+
+@media (max-width: 767px) {
+    .service-page-hero { min-height: 0; padding-top: 9rem; padding-bottom: 4rem; }
+    .service-hero-band { height: 16.5rem; }
+    .service-hero-title { font-size: clamp(2rem, 7.4vw, 3rem); line-height: 1.25; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .service-hero-eyebrow, .service-hero-title, .service-hero-button, .service-feature-copy,
+    .service-feature-image, .service-highlight-progress { animation: none; }
+    .service-page[data-motion="ready"] [data-service-reveal] { opacity: 1; transform: none; transition: none; }
+    .service-highlight-progress { width: 100%; }
+}
