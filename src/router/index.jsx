@@ -6,6 +6,7 @@ import { lazy, Suspense } from "react";
 const Contact = lazy(() => import("../pages/Contact"));
 const BlogDetail = lazy(() => import("../pages/Blogs/BlogDetail"));
 const Blogs = lazy(() => import("../pages/Blogs"));
+const Careers = lazy(() => import("../pages/Careers"));
 
 const Router = () => {
     return (
@@ -28,6 +29,7 @@ const Router = () => {
 export default Router;
 
 const routes = [
+    { path: "/careers", component: <Suspense fallback={<div className="min-h-screen bg-[#111214]" role="status" aria-label="Loading careers page" />}><Careers /></Suspense> },
     { path: "/insights/blogs/:slug", component: <Suspense fallback={<div className="min-h-screen bg-slate-950" role="status" aria-label="Loading article" />}><BlogDetail /></Suspense> },
     {
         path: "/insights/blogs",

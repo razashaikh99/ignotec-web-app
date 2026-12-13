@@ -5,6 +5,7 @@ const pages = [
     { title: "Start Here", path: "/", category: "Page" },
     { title: "Connect With Us", path: "/contact", category: "Page", keywords: "contact enquiry email" },
     { title: "Blogs & Articles", path: "/insights/blogs", category: "Page", keywords: "insights technology" },
+    { title: "Careers at Ignotec", path: "/careers", category: "Page", keywords: "jobs roles teams hiring opportunities internship" },
     ...blogArticles.map((guide) => ({
         title: guide.title,
         path: blogPath(guide),
