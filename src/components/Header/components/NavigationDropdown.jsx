@@ -53,7 +53,7 @@ const NavigationDropdown = ({ path, mobile = false, onNavigate }) => {
     const desktopHeight = {
         "/about": "min-h-130 2xl:min-h-170",
         "/digital-assets": "min-h-130 2xl:min-h-162",
-        "/solutions": "min-h-130 2xl:min-h-162",
+        "/industries": "min-h-130 2xl:min-h-162",
         "/startup-enablement": "min-h-130 2xl:min-h-162",
     }[path];
 

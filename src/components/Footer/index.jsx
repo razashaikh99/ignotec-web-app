@@ -84,7 +84,7 @@ const Footer = () => {
                                             <FooterLinks
                                                 links={group.items.map(([label, path]) => [
                                                     label,
-                                                    path.startsWith("/") ? path : `/solutions/${path}`,
+                                                    path.startsWith("/") ? path : `/industries/${path}`,
                                                 ])}
                                             />
                                         </div>

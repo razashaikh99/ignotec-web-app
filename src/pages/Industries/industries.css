@@ -1,0 +1,6 @@
+.industry-arrow { display: inline-flex; width: 2.25rem; height: 2.25rem; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 9999px; border: 1px solid #e2e8f0; color: #475569; background: #f8fafc; cursor: pointer; }
+.industry-arrow:hover { background: #ede9fe; color: #7e22ce; }
+.industry-arrow:focus-visible { outline: 2px solid #9333ea; outline-offset: 3px; }
+.industry-priority-track { scrollbar-width: thin; scrollbar-color: #cbd5e1 transparent; }
+.industry-page .service-hero-band img { object-position: center top; }
+@media (min-width: 768px) { .industry-page .service-page-hero { min-height: clamp(38rem, 80svh, 55rem); } }

@@ -83,7 +83,7 @@ export const navigationMenus = {
         groups: serviceMenuGroups,
         relativeLinks: true,
     },
-    "/solutions": {
+    "/industries": {
         mobileTitle: "All Industries",
         title: "Industries",
         image: heroSlide2,

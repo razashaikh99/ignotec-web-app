@@ -39,7 +39,7 @@ export const navItems = [
     {
         id: 2,
         label: "Industries",
-        path: "/solutions",
+        path: "/industries",
         hasDropdown: true,
     },
     {

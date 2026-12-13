@@ -132,3 +132,13 @@ After Vite builds, `scripts/generate-service-pages.mjs` renders the actual share
 Run `node --test scripts/service-pages.test.mjs scripts/blog-content.test.mjs` after a build to validate service-menu coverage, unique configurations, local images, generated pages and SEO data.
 
 Generated service and blog pages include flat `.html` files for extensionless direct visits as well as directory indexes. `vercel.json` enables clean URLs, redirects the four legacy service paths and rewrites only the client-rendered contact/careers routes, preserving generated HTML, image files and sitemaps. Set `VITE_SITE_URL` to the intended public origin before production builds.
+
+## Industry pages
+
+`/industries` and `/industries/:industrySlug` use one reusable template in `src/pages/Industries/`. `src/config/industryPages.js` supplies all ten sectors' hero copy, introductions, offerings linked to real service pages, local images and alt text, delivery stages, illustrative engagement ideas, relevant internal articles, technology choices and FAQs. Shared labels and delivery priorities are configured there too. The sector names and slugs follow `industryMenu.js`, including the existing `professional_and_business_services` slug.
+
+The layout follows the reviewed financial-services reference: an overlapping hero, image introduction, sticky offerings, horizontally scrollable priority cards, delivery carousel, dark capability band, technology marks, featured articles, related guides and an engagement carousel. Priorities scroll on touch or through arrow controls. Automatic carousels pause off-screen, on hover or focus and through their pause controls, and respect reduced motion. The technology marks describe capabilities; the delivery stages and illustrative engagements are Ignotec content, not third-party awards, testimonials or claimed client outcomes.
+
+Header, footer and search now link to the industry routes. Old `/solutions` URLs redirect to their corresponding industry pages in the client and on Vercel. The build renders eleven industry HTML pages from the same React template, with local page CSS, unique metadata, matching structured data and `industry-sitemap.xml`; the combined sitemap includes them too. Asset origins are recorded in `industryImageCredits.json`, and every downloaded raster asset is local WebP. Browser review profiles and screenshots belong outside the repository in the system temporary directory.
+
+After building, run `node --test scripts/industry-pages.test.mjs scripts/service-pages.test.mjs scripts/blog-content.test.mjs` to verify menu coverage, service links, image formats, generated HTML, structured data, sitemaps and existing pages.

@@ -1,0 +1,68 @@
+[
+  {
+    "file": "/images/industries/hero.webp",
+    "source": "https://www.systemsltd.com/sites/default/files/2023-07/shutterstock_1930856735%20%281%29%20%281%29.webp",
+    "provider": "Systems Limited reference visual",
+    "bytes": 63196
+  },
+  {
+    "file": "/images/industries/banking.webp",
+    "source": "https://www.systemsltd.com/sites/default/files/2023-07/MicrosoftTeams-image%20%2872%29.webp",
+    "provider": "Systems Limited reference visual",
+    "bytes": 43622
+  },
+  {
+    "file": "/images/industries/retail.webp",
+    "source": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&q=85&fit=crop",
+    "provider": "Unsplash",
+    "bytes": 100454
+  },
+  {
+    "file": "/images/industries/education.webp",
+    "source": "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=1200&q=85&fit=crop",
+    "provider": "Unsplash",
+    "bytes": 109400
+  },
+  {
+    "file": "/images/industries/healthcare.webp",
+    "source": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&q=85&fit=crop",
+    "provider": "Unsplash",
+    "bytes": 46242
+  },
+  {
+    "file": "/images/industries/property.webp",
+    "source": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=85&fit=crop",
+    "provider": "Unsplash",
+    "bytes": 151862
+  },
+  {
+    "file": "/images/industries/professional.webp",
+    "source": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1200&q=85&fit=crop",
+    "provider": "Unsplash",
+    "bytes": 80176
+  },
+  {
+    "file": "/images/industries/manufacturing.webp",
+    "source": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1200&q=85&fit=crop",
+    "provider": "Unsplash",
+    "bytes": 131454
+  },
+  {
+    "file": "/images/industries/logistics.webp",
+    "source": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200&q=85&fit=crop",
+    "provider": "Unsplash",
+    "bytes": 251544
+  },
+  {
+    "file": "/images/industries/travel.webp",
+    "source": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&q=85&fit=crop",
+    "provider": "Unsplash",
+    "bytes": 172424
+  },
+  {
+    "file": "/images/industries/technology.webp",
+    "source": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&q=85&fit=crop",
+    "provider": "Unsplash",
+    "bytes": 179288
+  }
+]
