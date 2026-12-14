@@ -2,17 +2,95 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "redirects": [
-    { "source": "/solutions", "destination": "/industries", "permanent": true },
-    { "source": "/solutions/:industrySlug", "destination": "/industries/:industrySlug", "permanent": true },
-    { "source": "/industries/professional-business-services", "destination": "/industries/professional_and_business_services", "permanent": true },
-    { "source": "/industries/financial-services", "destination": "/industries/banking-financial-services", "permanent": true },
-    { "source": "/services/ai-transformation", "destination": "/services/ai-business-automation", "permanent": true },
-    { "source": "/services/cloud-solutions", "destination": "/services/cloud-network-services", "permanent": true },
-    { "source": "/services/digital-strategy", "destination": "/services/ecommerce-design-development", "permanent": true },
-    { "source": "/services/data-analytics", "destination": "/services/it-infrastructure-management", "permanent": true }
+    {
+      "source": "/about/who-we-are",
+      "destination": "/about#who-we-are",
+      "permanent": true
+    },
+    {
+      "source": "/about/mission-vision",
+      "destination": "/about#mission-vision",
+      "permanent": true
+    },
+    {
+      "source": "/about/our-approach",
+      "destination": "/about#our-approach",
+      "permanent": true
+    },
+    {
+      "source": "/about/portfolio",
+      "destination": "/about#portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/about/partners-collaborations",
+      "destination": "/about#partners-collaborations",
+      "permanent": true
+    },
+    {
+      "source": "/about/leadership-team",
+      "destination": "/about#leadership-team",
+      "permanent": true
+    },
+    {
+      "source": "/about/life-at-ignotec",
+      "destination": "/about#life-at-ignotec",
+      "permanent": true
+    },
+    {
+      "source": "/about/global-presence",
+      "destination": "/about#global-presence",
+      "permanent": true
+    },
+    {
+      "source": "/solutions",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/:industrySlug",
+      "destination": "/industries/:industrySlug",
+      "permanent": true
+    },
+    {
+      "source": "/industries/professional-business-services",
+      "destination": "/industries/professional_and_business_services",
+      "permanent": true
+    },
+    {
+      "source": "/industries/financial-services",
+      "destination": "/industries/banking-financial-services",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-transformation",
+      "destination": "/services/ai-business-automation",
+      "permanent": true
+    },
+    {
+      "source": "/services/cloud-solutions",
+      "destination": "/services/cloud-network-services",
+      "permanent": true
+    },
+    {
+      "source": "/services/digital-strategy",
+      "destination": "/services/ecommerce-design-development",
+      "permanent": true
+    },
+    {
+      "source": "/services/data-analytics",
+      "destination": "/services/it-infrastructure-management",
+      "permanent": true
+    }
   ],
   "rewrites": [
-    { "source": "/contact", "destination": "/" },
-    { "source": "/careers", "destination": "/" }
+    {
+      "source": "/contact",
+      "destination": "/"
+    },
+    {
+      "source": "/careers",
+      "destination": "/"
+    }
   ]
 }

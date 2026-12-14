@@ -9,6 +9,7 @@ const Blogs = lazy(() => import("../pages/Blogs"));
 const Careers = lazy(() => import("../pages/Careers"));
 const Services = lazy(() => import("../pages/Services"));
 const Industries = lazy(() => import("../pages/Industries"));
+const About = lazy(() => import("../pages/About"));
 
 function LegacyIndustryRoute() {
     const { industrySlug } = useParams();
@@ -36,6 +37,8 @@ const Router = () => {
 export default Router;
 
 const routes = [
+    { path: "/about", component: <Suspense fallback={<div className="min-h-screen bg-[#25293d]" role="status" aria-label="Loading About Ignotec" />}><About /></Suspense> },
+    { path: "/about/:aboutSection", component: <Suspense fallback={<div className="min-h-screen bg-[#25293d]" role="status" aria-label="Loading About Ignotec" />}><About /></Suspense> },
     { path: "/industries", component: <Suspense fallback={<div className="min-h-screen bg-slate-950" role="status" aria-label="Loading industries" />}><Industries /></Suspense> },
     { path: "/industries/:industrySlug", component: <Suspense fallback={<div className="min-h-screen bg-slate-950" role="status" aria-label="Loading industry" />}><Industries /></Suspense> },
     { path: "/solutions", component: <LegacyIndustryRoute />, noWrapper: true },

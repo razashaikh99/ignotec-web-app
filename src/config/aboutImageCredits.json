@@ -1,0 +1,20 @@
+[
+  {
+    "file": "/images/about/collaboration.webp",
+    "source": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600&q=85&fit=crop",
+    "provider": "Unsplash",
+    "bytes": 122860
+  },
+  {
+    "file": "/images/about/workplace.webp",
+    "source": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600&q=85&fit=crop",
+    "provider": "Unsplash",
+    "bytes": 359758
+  },
+  {
+    "file": "/images/about/nature.webp",
+    "source": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1600&q=85&fit=crop",
+    "provider": "Unsplash",
+    "bytes": 418362
+  }
+]

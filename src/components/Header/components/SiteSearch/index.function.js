@@ -2,9 +2,12 @@ import { useEffect, useRef, useState } from "react";
 import { blogArticles, blogPath } from "../../../../config/blogArticles";
 import { servicePages } from "../../../../config/servicePages";
 import { industryPages } from "../../../../config/industryPages";
+import { aboutSections } from "../../../../config/aboutPage";
 
 const pages = [
     { title: "Start Here", path: "/", category: "Page" },
+    { title: "About Ignotec", path: "/about", category: "Page", keywords: "company who we are mission values" },
+    ...aboutSections.map((section) => ({ title: section.label, path: `/about#${section.id}`, category: "About Ignotec" })),
     { title: "Connect With Us", path: "/contact", category: "Page", keywords: "contact enquiry email" },
     { title: "Blogs & Articles", path: "/insights/blogs", category: "Page", keywords: "insights technology" },
     { title: "Careers at Ignotec", path: "/careers", category: "Page", keywords: "jobs roles teams hiring opportunities internship" },

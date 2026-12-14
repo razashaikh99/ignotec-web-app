@@ -8,6 +8,8 @@ import { servicePath, serviceSchema } from "../src/utils/serviceSeo.js";
 import { blogArticles, blogPath } from "../src/config/blogArticles.js";
 import { industryPages, industriesOverview } from "../src/config/industryPages.js";
 import { industryPath, industrySchema } from "../src/utils/industrySeo.js";
+import { aboutPage } from "../src/config/aboutPage.js";
+import { aboutPath, aboutSchema } from "../src/utils/aboutSeo.js";
 
 const origin = new URL(process.env.VITE_SITE_URL || loadEnv("production", process.cwd(), "VITE_").VITE_SITE_URL || "https://ignotec.com").origin;
 const template = await readFile("dist/index.html", "utf8");
@@ -25,6 +27,7 @@ try {
     for (const type of [
         { entry: "src/pages/Services/index.jsx", pages: [servicesOverview, ...servicePages], path: servicePath, schema: serviceSchema, prefix: "service", route: "/services", param: "serviceSlug" },
         { entry: "src/pages/Industries/index.jsx", pages: [industriesOverview, ...industryPages], path: industryPath, schema: industrySchema, prefix: "industry", route: "/industries", param: "industrySlug" },
+        { entry: "src/pages/About/index.jsx", pages: [aboutPage], path: aboutPath, schema: aboutSchema, prefix: "about", route: "/about" },
     ]) {
     const { default: Page } = await server.ssrLoadModule("/" + type.entry);
     const serviceStyles = stylesFor(type.entry);
@@ -59,7 +62,7 @@ const servicePaths = [servicesOverview, ...servicePages].map(servicePath);
 const industryPaths = [industriesOverview, ...industryPages].map(industryPath);
 await writeFile("dist/service-sitemap.xml", xml(servicePaths));
 await writeFile("dist/industry-sitemap.xml", xml(industryPaths));
-await writeFile("dist/sitemap.xml", xml(["/", "/contact", "/careers", "/insights/blogs", ...blogArticles.map(blogPath), ...servicePaths, ...industryPaths]));
+await writeFile("dist/sitemap.xml", xml(["/", "/about", "/contact", "/careers", "/insights/blogs", ...blogArticles.map(blogPath), ...servicePaths, ...industryPaths]));
 try { await readFile("dist/robots.txt"); }
 catch { await writeFile("dist/robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`); }
-console.log(`Generated ${servicePaths.length} service pages and ${industryPaths.length} industry pages from shared React templates, plus sitemaps`);
+console.log(`Generated ${servicePaths.length} service pages, ${industryPaths.length} industry pages and About Ignotec from shared React templates, plus sitemaps`);
