@@ -81,6 +81,766 @@
       "source": "/services/data-analytics",
       "destination": "/services/it-infrastructure-management",
       "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-best-shopify-alternatives-pakistan",
+      "destination": "/insights/blogs/choosing-an-e-commerce-platform-beyond-your-first-store-builder",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-shopify-vs-daraz-pakistan",
+      "destination": "/insights/blogs/shopify-vs-daraz-which-is-better-for-pakistani-sellers",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-best-ecommerce-payment-gateway-pakistan",
+      "destination": "/insights/blogs/best-ecommerce-payment-gateways-in-pakistan-how-to-choose",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-shopify-vs-wix-pakistan",
+      "destination": "/insights/blogs/shopify-vs-wix-for-ecommerce-in-pakistan-which-should-you-choose",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-seo-vs-aeo-vs-geo-pakistan",
+      "destination": "/insights/blogs/seo-vs-aeo-vs-geo-in-pakistan-what-is-the-difference-and-which-does-your-business-need",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-chatgpt-business-profile-optimization",
+      "destination": "/insights/blogs/preparing-accurate-business-information-for-ai-discovery",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-how-geo-helps-small-businesses-pakistan",
+      "destination": "/insights/blogs/how-geo-helps-small-businesses-in-pakistan-benefits-and-practical-steps",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-bespoke-web-development-process-pakistan",
+      "destination": "/insights/blogs/bespoke-web-development-process-in-pakistan-from-planning-to-launch",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-social-media-roi-measurement-frameworks",
+      "destination": "/insights/blogs/social-media-roi-measurement-frameworks-how-to-choose-the-right-one",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-profound-agents-marketing-automation",
+      "destination": "/insights/blogs/marketing-agents-define-the-workflow-before-adding-automation",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-local-business-optimization-pakistan",
+      "destination": "/insights/blogs/how-to-optimize-a-local-business-in-pakistan-a-step-by-step-guide",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-digital-marketing-roi-pakistan",
+      "destination": "/insights/blogs/how-to-calculate-digital-marketing-roi-in-pakistan-formula-examples-tracking",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-ui-ux-design-company-pakistan-business-growth",
+      "destination": "/insights/blogs/ui-ux-design-company-in-pakistan-services-process-benefits",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-understanding-hreflang-the-key-to-multilingual-seo",
+      "destination": "/insights/blogs/hreflang-tags-implementation-examples-common-mistakes",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-branding-agency-in-karachi-2025",
+      "destination": "/insights/blogs/branding-agency-in-karachi-services-costs-how-to-choose",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-seo-vs-ppc-best-strategy-for-business",
+      "destination": "/insights/blogs/seo-vs-ppc-which-strategy-is-right-for-your-business",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-top-10-digital-marketing-trends-in-pakistan-2024",
+      "destination": "/insights/blogs/digital-marketing-trends-in-pakistan",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-best-digital-marketing-agency-in-pakistan",
+      "destination": "/insights/blogs/how-to-choose-the-best-digital-marketing-agency-in-pakistan",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-shopify-vs-wordpress-pakistani-ecommerce",
+      "destination": "/insights/blogs/wordpress-vs-shopify-which-platform-is-best-for-pakistani-ecommerce",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-how-can-ai-automate-your-marketing-funnel-efficiently",
+      "destination": "/insights/blogs/how-can-ai-automate-your-marketing-funnel-efficiently",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-harnessing-the-tiktok-ads-library-for-marketing-success",
+      "destination": "/insights/blogs/harnessing-the-tiktok-ads-library-for-marketing-success",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-shopify-store-redesign-real-results-case-studies",
+      "destination": "/insights/blogs/planning-a-store-redesign-around-customer-friction",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-7-secrets-e-commerce-success-in-pakistan",
+      "destination": "/insights/blogs/secrets-to-e-commerce-success-in-pakistan",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-importance-of-local-seo-for-business-in-pakistan",
+      "destination": "/insights/blogs/the-importance-of-local-seo-for-your-business-in-pakistan",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-ecommerce-website-development-pakistan-2025",
+      "destination": "/insights/blogs/ecommerce-website-development-in-pakistan-a-complete-guide",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-how-to-measure-social-media-marketing-roi-expando",
+      "destination": "/insights/blogs/how-to-measure-roi-on-social-media-marketing-efforts",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-top-digital-marketing-agency-pakistan-choose-right-partner",
+      "destination": "/insights/blogs/top-digital-marketing-agency-in-pakistan-how-to-choose-the-right-partner-for-your-business",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-digital-marketing-strategies-for-ecommerce",
+      "destination": "/insights/blogs/digital-marketing-strategies-for-e-commerce-success",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-seo-services-in-karachi-rank-higher-with-expando",
+      "destination": "/insights/blogs/seo-services-in-karachi-a-clear-scope-for-business-visibility",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-seo-services-in-pakistan-karachi-what-to-expect-2025",
+      "destination": "/insights/blogs/seo-services-in-karachi-pakistan-what-businesses-should-expect",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-local-seo-small-businesses-karachi",
+      "destination": "/insights/blogs/why-local-seo-is-a-game-changer-for-small-businesses-in-karachi",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-future-of-digital-marketing-in-pakistan-2025-trends",
+      "destination": "/insights/blogs/the-future-of-digital-marketing-in-pakistan-trends-to-watch",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-top-5-digital-marketing-strategies-for-pakistani-businesses-in-2025",
+      "destination": "/insights/blogs/digital-marketing-strategies-for-pakistani-businesses",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-top-blogging-websites-in-pakistan",
+      "destination": "/insights/blogs/building-a-useful-digital-marketing-reading-and-learning-plan",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-what-is-roi-in-seo-pakistan",
+      "destination": "/insights/blogs/what-is-roi-in-seo-in-pakistan-calculation-guide",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-digital-marketing-budget-pakistan",
+      "destination": "/insights/blogs/digital-marketing-budget-in-pakistan-how-much-should-you-spend-in-pkr",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-business-listing-sites-pakistan",
+      "destination": "/insights/blogs/best-business-listing-sites-in-pakistan-free-directories-to-list-your-business",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-digital-marketing-agency-signs-youve-outgrown-it",
+      "destination": "/insights/blogs/digital-marketing-agency-has-your-business-outgrown-it",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-nextjs-vs-wordpress",
+      "destination": "/insights/blogs/next-js-vs-wordpress-which-should-your-business-choose",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-mobile-app-development-services-karachi",
+      "destination": "/insights/blogs/planning-a-mobile-app-release-around-an-achievable-first-workflow",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-best-seo-expert-in-pakistan",
+      "destination": "/insights/blogs/best-seo-expert-in-pakistan-5-questions-before-you-hire",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-social-media-content-generates-highest-quality-leads",
+      "destination": "/insights/blogs/what-social-media-content-generates-the-highest-quality-leads",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-website-features-customers-expect-before-contacting-business",
+      "destination": "/insights/blogs/what-website-features-do-customers-expect-before-they-contact-your-business",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-how-ai-automation-helps-businesses-generate-more-qualified-leads",
+      "destination": "/insights/blogs/how-can-ai-automation-help-businesses-generate-more-qualified-leads",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-how-businesses-rank-in-ai-overviews-and-generative-search-results",
+      "destination": "/insights/blogs/preparing-clear-content-for-ai-assisted-search",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-how-ai-automation-is-reducing-operational-costs-for-modern-businesses",
+      "destination": "/insights/blogs/how-ai-automation-reduces-costs-for-modern-businesses",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-why-website-speed-matters-more-than-design-for-business-growth",
+      "destination": "/insights/blogs/website-speed-and-design-improving-the-complete-customer-journey",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-why-most-social-media-content-fails-to-build-trust",
+      "destination": "/insights/blogs/why-most-social-media-content-fails-to-build-trust",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-how-to-scale-seo-results-without-increasing-your-budget",
+      "destination": "/insights/blogs/prioritising-seo-improvements-within-an-existing-budget",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-how-does-social-media-visibility-fail-to-turn-into-actual-sales",
+      "destination": "/insights/blogs/how-does-social-media-visibility-fail-to-turn-into-actual-sales",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-where-do-most-ppc-campaigns-lose-high-intent-customers",
+      "destination": "/insights/blogs/where-do-most-ppc-campaigns-lose-high-intent-customers",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-why-your-website-ranks-on-google-but-fails-to-generate-leads",
+      "destination": "/insights/blogs/why-your-website-ranks-on-google-but-fails-to-generate-leads",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-what-is-ai-automation-and-how-does-it-work-in-2026",
+      "destination": "/insights/blogs/what-is-ai-automation-and-how-does-it-work",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-what-are-the-top-ai-seo-trends-you-must-know-in-2026",
+      "destination": "/insights/blogs/evaluating-ai-search-changes-through-useful-customer-questions",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-how-to-optimize-a-shopify-store-for-seo-and-search-traffic",
+      "destination": "/insights/blogs/how-to-optimize-a-shopify-store-for-seo-and-search-traffic",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-which-web-development-frameworks-should-i-learn-in-2026",
+      "destination": "/insights/blogs/which-web-development-languages-and-frameworks-should-i-learn",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-seo-factors-that-improve-website-visibility-expando",
+      "destination": "/insights/blogs/what-are-the-key-factors-for-improving-website-visibility-in-search-results",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-scalable-cloud-backend-solution-for-web-apps-guide-expando",
+      "destination": "/insights/blogs/which-cloud-services-offer-scalable-backend-solutions-for-web-apps",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-find-the-best-wordpress-hosting-beginners-guide-expando",
+      "destination": "/insights/blogs/where-can-i-find-web-hosting-services-with-easy-wordpress-integration",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-website-redesign-vs-new-website-which-one-you-need",
+      "destination": "/insights/blogs/website-redesign-vs-new-website-which-one-do-you-need",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-organic-vs-paid-social-media-which-drives-better-results",
+      "destination": "/insights/blogs/organic-vs-paid-social-media-marketing-which-works-better",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-why-is-my-website-not-ranking-on-google-even-after-months",
+      "destination": "/insights/blogs/why-is-my-website-not-ranking-on-google-even-after-months",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-step-by-step-guide-to-evaluating-mobile-app-development-companies",
+      "destination": "/insights/blogs/step-by-step-guide-to-evaluating-mobile-app-development-companies",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-the-ultimate-guide-to-the-best-email-sms-marketing-automation-tools-in-2025",
+      "destination": "/insights/blogs/the-ultimate-guide-to-the-best-email-sms-marketing-automation-tools",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-how-to-future-proof-your-web-development-career-in-the-age-of-ai",
+      "destination": "/insights/blogs/building-development-judgement-alongside-ai-assisted-tools",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-how-to-build-a-successful-social-media-strategy-ai-ads-and-local-vs-global-insights",
+      "destination": "/insights/blogs/how-to-build-a-successful-social-media-strategy-ai-ads-and-local-vs-global-insights",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-how-to-turn-seo-traffic-into-paying-customers",
+      "destination": "/insights/blogs/how-to-turn-seo-traffic-into-paying-customers",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-5-common-shopify-design-mistakes-that-hurt-your-conversions",
+      "destination": "/insights/blogs/shopify-design-mistakes-that-hurt-your-conversions",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-top-web-app-security-practices-every-business-owner-should-know",
+      "destination": "/insights/blogs/top-web-app-security-practices-every-business-owner-should-know",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-the-hidden-role-of-app-performance-in-building-brand-loyalty",
+      "destination": "/insights/blogs/the-hidden-role-of-app-performance-in-building-brand-loyalty",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-wordpress-development-agency-pakistan-2025",
+      "destination": "/insights/blogs/wordpress-development-agency-in-pakistan-why-businesses-prefer-wordpress",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-ecommerce-website-development-in-pakistan-2025",
+      "destination": "/insights/blogs/ecommerce-website-development-in-pakistan-trends-costs-best-practices",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-why-web-app-development-is-the-backbone-of-modern-businesses",
+      "destination": "/insights/blogs/why-web-app-development-is-the-backbone-of-modern-businesses",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-choose-right-seo-agency-key-factors",
+      "destination": "/insights/blogs/how-to-choose-the-right-seo-agency-7-factors-that-matter",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-brand-identity-strategies-global-success",
+      "destination": "/insights/blogs/building-a-powerful-brand-identity-strategies-that-work-globally",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-logo-design-psychology-brand-identity",
+      "destination": "/insights/blogs/the-psychology-of-logo-design-how-brands-win-with-visual-identity",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-social-marketing-tips-for-more-sales",
+      "destination": "/insights/blogs/social-media-marketing-strategies-that-boost-engagement-sales",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-website-development-company-pakistan-trends-costs-benefits",
+      "destination": "/insights/blogs/website-development-company-in-pakistan-trends-costs-benefits",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-high-converting-website-design-pakistani-audience",
+      "destination": "/insights/blogs/how-to-design-a-high-converting-website-for-pakistani-audiences",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-business-social-media-marketing-plan",
+      "destination": "/insights/blogs/why-every-business-needs-a-social-media-marketing-plan",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-web-design-to-convert-visitors-into-customers",
+      "destination": "/insights/blogs/the-role-of-web-design-in-converting-visitors-into-customers",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-5-proven-strategies-for-email-and-sms-marketing-in-pakistan-boosting-engagement-by-40",
+      "destination": "/insights/blogs/email-and-messaging-campaigns-built-around-relevant-communication",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-ai-in-graphic-design-transforming-creativity",
+      "destination": "/insights/blogs/using-ai-assisted-design-with-originality-and-review",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-expando-your-award-winning-digital-marketing-agency-in-pakistan",
+      "destination": "/insights/blogs/evaluating-an-agency-through-delivery-evidence-and-ownership",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-web-dev-types-stages-wordpress-tips",
+      "destination": "/insights/blogs/the-journey-through-web-development-types-stages-and-wordpress-mastery",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-7-data-driven-strategies-2024-boost-online-presence",
+      "destination": "/insights/blogs/a-data-led-visibility-plan-for-businesses-in-karachi",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-plagiarism-and-chatgpt-separating-fact-from-fiction",
+      "destination": "/insights/blogs/plagiarism-and-chatgpt-separating-fact-from-fiction",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-make-money-with-wordpress-100-visitors-into-100-now",
+      "destination": "/insights/blogs/planning-website-monetisation-around-a-useful-audience",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-seo-mastery-basics-to-top-rankings",
+      "destination": "/insights/blogs/why-mastering-seo-matters-from-basics-to-top-rankings",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-logo-design-tips",
+      "destination": "/insights/blogs/how-to-create-a-logo-that-speaks-for-your-brand-expert-tips",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-email-marketing-agency",
+      "destination": "/insights/blogs/why-your-business-needs-an-email-marketing-agency-unveiling-benefits",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-wordpress-website",
+      "destination": "/insights/blogs/planning-a-maintainable-content-website",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-the-what-why-and-how-of-mastering-ppc-proven-tactics-for-a-successful-campaign-in-2024",
+      "destination": "/insights/blogs/the-what-why-and-how-of-mastering-ppc-tactics-for-a-successful-campaign",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-google-ai-2024",
+      "destination": "/insights/blogs/the-evolution-of-search-google-s-ai-why-what-and-how-it-shapes-the-future",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-2024s-ai-search-evolution-what-how-why",
+      "destination": "/insights/blogs/your-guide-to-s-search-engine-evolution-with-ai-how-what-and-why",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-expert-insights-tiktok-ads-agency",
+      "destination": "/insights/blogs/expert-insights-tiktok-ads-agency-account-essentials-for-business-growth",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-wordpress-and-shopify-2024",
+      "destination": "/insights/blogs/choosing-between-content-led-and-managed-store-platforms",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-what-are-instagram-reels",
+      "destination": "/insights/blogs/what-are-instagram-reels",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-best-time-to-post-on-sicial-media",
+      "destination": "/insights/blogs/the-best-time-to-post-on-social-media",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-web-analytics",
+      "destination": "/insights/blogs/what-is-web-analytics",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-wkwebview",
+      "destination": "/insights/blogs/what-is-wkwebview",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-what-is-api",
+      "destination": "/insights/blogs/what-is-api-and-how-are-they-essential",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/expando-youtube-ads",
+      "destination": "/insights/blogs/how-youtube-ads-are-helpful-for-a-business",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-how-can-us-companies-hire-a-digital-marketing-agency-in-pakistan-and-reduce-costs",
+      "destination": "/insights/blogs/how-can-us-companies-hire-a-digital-marketing-agency-in-pakistan-and-reduce-costs",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-web-app-vs-mobile-app-which-should-your-business-build-first",
+      "destination": "/insights/blogs/web-app-vs-mobile-app-which-should-your-business-build-first",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-how-ai-features-are-changing-booking-apps-recommendations-chatbots-more",
+      "destination": "/insights/blogs/how-ai-features-are-changing-booking-apps-recommendations-chatbots-more",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-saas-application-development-from-idea-to-launch-and-scaling",
+      "destination": "/insights/blogs/saas-application-development-from-idea-to-launch-and-scaling",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-which-crm-choose-automate-sales-leads-customer-management",
+      "destination": "/insights/blogs/how-to-select-a-crm-that-automates-sales-leads-customer-management",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-the-future-of-software-development-in-an-ai-first-world",
+      "destination": "/insights/blogs/the-future-of-software-development-in-an-ai-first-world",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-why-transportation-businesses-are-moving-to-digital-dispatch-systems",
+      "destination": "/insights/blogs/why-transportation-businesses-are-moving-to-digital-dispatch-systems",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-why-the-seo-aeo-geo-trifecta-is-the-new-gold-standard-for-u-s-small-businesses",
+      "destination": "/insights/blogs/why-the-seo-aeo-geo-trifecta-is-the-new-gold-standard-for-u-s-small-businesses",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-why-users-trust-ai-recommendations-more-than-google-results",
+      "destination": "/insights/blogs/helping-customers-evaluate-ai-recommendations-with-clear-evidence",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-how-do-we-assist-solar-companies-in-expanding-their-customer-base",
+      "destination": "/insights/blogs/how-do-we-assist-solar-companies-in-expanding-their-customer-base",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-why-is-tiktok-advertising-a-game-changer-for-e-commerce",
+      "destination": "/insights/blogs/why-is-tiktok-advertising-a-game-changer-for-e-commerce",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-how-can-your-business-optimize-its-google-ads-for-maximum-roi",
+      "destination": "/insights/blogs/how-can-your-business-optimize-its-google-ads-for-maximum-roi",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-clutch-names-digital-minds-pakistan-as-one-of-the-best-digital-strategy-agencies-in-pakistan",
+      "destination": "/insights/blogs/agency-recognition-vs-delivery-evidence-what-to-ask-before-hiring",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-top-seo-consultants-in-pakistan-you-should-know",
+      "destination": "/insights/blogs/top-seo-consultants-in-pakistan-you-should-know",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-digital-minds-pakistan-unveiled-new-corporate-logo-reflecting-brands-renewed-global-footprint",
+      "destination": "/insights/blogs/planning-a-brand-identity-refresh-across-customer-touchpoints",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-best-trusted-cpa-networks-you-will-be-using-in-2021",
+      "destination": "/insights/blogs/evaluating-cost-per-action-programmes-and-operating-requirements",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-what-is-wordpress-8-benefits-of-using-wordpress",
+      "destination": "/insights/blogs/what-is-wordpress-8-benefits-of-using-wordpress",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-why-you-should-learn-wordpress",
+      "destination": "/insights/blogs/why-you-should-learn-wordpress",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-6-important-reasons-why-you-should-use-wordpress-for-your-website",
+      "destination": "/insights/blogs/reasons-why-you-should-use-wordpress-for-your-website",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-why-use-wordpress-a-deep-dive-into-10-good-reasons",
+      "destination": "/insights/blogs/why-use-wordpress-a-deep-dive-into-10-good-reasons",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-affiliate-marketing-networks-complete-guide-on-types-tips-advertising",
+      "destination": "/insights/blogs/affiliate-marketing-networks-complete-guide-on-types-tips-advertising",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-how-to-become-an-affiliate-marketer",
+      "destination": "/insights/blogs/how-to-become-an-affiliate-marketer",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-the-most-in-demand-skills-to-land-your-dream-job",
+      "destination": "/insights/blogs/the-most-in-demand-skills-to-land-your-dream-job",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-secure-your-career-by-knowing-the-importance-of-skills-in-life",
+      "destination": "/insights/blogs/secure-your-career-by-knowing-the-importance-of-skills-in-life",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-essential-web-design-skills-that-take-your-career-to-next-level",
+      "destination": "/insights/blogs/essential-web-design-skills-that-take-your-career-to-next-level",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-10-successful-entrepreneurs-who-dont-have-degree",
+      "destination": "/insights/blogs/entrepreneurship-education-and-practical-learning-choosing-your-path",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-how-to-become-a-web-designer-without-a-degree",
+      "destination": "/insights/blogs/how-to-become-a-web-designer-without-a-degree",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-highest-paying-freelance-jobs-from-home-you-cant-miss",
+      "destination": "/insights/blogs/building-a-sustainable-freelance-service-from-home",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-career-growth-scope-of-web-development-in-pakistan",
+      "destination": "/insights/blogs/career-growth-scope-of-web-development-in-pakistan",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-how-to-start-a-business-with-no-money",
+      "destination": "/insights/blogs/how-to-start-a-business-with-no-money",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-difference-between-web-design-and-web-development",
+      "destination": "/insights/blogs/difference-between-web-design-and-web-development",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-best-graphic-design-software-for-beginners",
+      "destination": "/insights/blogs/best-graphic-design-software-for-beginners",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-scope-of-graphic-designing-in-pakistan",
+      "destination": "/insights/blogs/scope-of-graphic-designing-in-pakistan",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-ecommerce-branding-how-to-create-a-strong-brand-identity",
+      "destination": "/insights/blogs/ecommerce-branding-how-to-create-a-strong-brand-identity",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-digital-marketing-jobs-starting-salary-trends",
+      "destination": "/insights/blogs/understanding-digital-marketing-roles-and-career-expectations",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-online-marketing-for-ecommerce-startups",
+      "destination": "/insights/blogs/online-marketing-for-ecommerce-startups",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-digital-marketing-for-real-estate-business-in-pakistan",
+      "destination": "/insights/blogs/real-estate-digital-marketing-services",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-mobile-ecommerce-stats-in-2019-future-online-shopping-trends-of-mcommerce",
+      "destination": "/insights/blogs/designing-mobile-shopping-around-real-customer-tasks",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-digital-pakistan-initiative-debriefing-the-scope-impacts-of-campaign",
+      "destination": "/insights/blogs/turning-digital-adoption-goals-into-a-useful-first-workflow",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-how-to-become-a-seo-expert",
+      "destination": "/insights/blogs/how-to-become-a-seo-expert",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-how-atif-founded-his-own-company-after-completing-his-digital-marketing-certificate",
+      "destination": "/insights/blogs/from-digital-skills-training-to-a-clear-first-service-offer",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-how-to-become-a-social-media-marketer-things-you-probably-didnt-know",
+      "destination": "/insights/blogs/how-to-become-a-social-media-marketer-things-you-probably-didn-t-know",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalminds-how-to-become-a-freelance-digital-marketer-everything-you-need-to-know",
+      "destination": "/insights/blogs/how-to-become-a-freelance-digital-marketer-everything-you-need-to-know",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalmarketingagency-best-digital-marketing-agency-pakistan",
+      "destination": "/insights/blogs/comparing-digital-marketing-partners-through-a-common-brief",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalmarketingagency-best-web-development-agency",
+      "destination": "/insights/blogs/best-web-development-agency-how-to-choose-the-right-partner",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalmarketingagency-how-to-start-affiliate-marketing-in-pakistan-without-investment",
+      "destination": "/insights/blogs/planning-a-low-budget-affiliate-content-project",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalmarketingagency-digital-marketing-trends-pakistan",
+      "destination": "/insights/blogs/digital-marketing-trends-in-pakistan-what-small-and-medium-businesses-should-know",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalmarketingagency-freelancer-or-remote-worker-in-pakistan",
+      "destination": "/insights/blogs/how-to-succeed-as-a-freelancer-or-remote-worker-in-pakistan",
+      "permanent": true
+    },
+    {
+      "source": "/insights/blogs/digitalmarketingagency-tech-and-digital-tools-guide",
+      "destination": "/insights/blogs/beginner-friendly-tech-and-digital-tools-tutorials-for-pakistani-users",
+      "permanent": true
     }
   ],
   "rewrites": [

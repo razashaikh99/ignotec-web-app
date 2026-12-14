@@ -1,0 +1,658 @@
+{
+  "article-001": {
+    "path": "/images/blogs/editorial/article-001.webp",
+    "alt": "person writing on white paper"
+  },
+  "article-002": {
+    "path": "/images/blogs/editorial/article-002.webp",
+    "alt": "turned on monitoring screen"
+  },
+  "article-003": {
+    "path": "/images/blogs/editorial/article-003.webp",
+    "alt": "Abstract blue waves of glowing particles"
+  },
+  "article-004": {
+    "path": "/images/blogs/editorial/article-004.webp",
+    "alt": "a toy shopping cart"
+  },
+  "article-005": {
+    "path": "/images/blogs/editorial/article-005.webp",
+    "alt": "group of people using laptop computer"
+  },
+  "article-006": {
+    "path": "/images/blogs/editorial/article-006.webp",
+    "alt": "A black computer processor chip with gold pins on a dark circuit board"
+  },
+  "article-007": {
+    "path": "/images/blogs/editorial/article-007.webp",
+    "alt": "black flat screen computer monitor"
+  },
+  "article-008": {
+    "path": "/images/blogs/editorial/article-008.webp",
+    "alt": "watercolor wireframe sketches of website layouts"
+  },
+  "article-009": {
+    "path": "/images/blogs/editorial/article-009.webp",
+    "alt": "Team collaborating with sticky notes on glass wall"
+  },
+  "article-010": {
+    "path": "/images/blogs/editorial/article-010.webp",
+    "alt": "brown concrete building under white clouds during daytime"
+  },
+  "article-011": {
+    "path": "/images/blogs/editorial/article-011.webp",
+    "alt": "person writing on white paper"
+  },
+  "article-012": {
+    "path": "/images/blogs/editorial/article-012.webp",
+    "alt": "Diverse team collaborating on a project in an office"
+  },
+  "article-013": {
+    "path": "/images/blogs/editorial/article-013.webp",
+    "alt": "brown cardboard box on white table"
+  },
+  "article-014": {
+    "path": "/images/blogs/editorial/article-014.webp",
+    "alt": "Hand holding colorful shopping bags against a light background"
+  },
+  "article-015": {
+    "path": "/images/blogs/editorial/article-015.webp",
+    "alt": "a purple background with a basket of items and a target"
+  },
+  "article-016": {
+    "path": "/images/blogs/editorial/article-016.webp",
+    "alt": "Cardboard boxes and packaging supplies in a warehouse"
+  },
+  "article-017": {
+    "path": "/images/blogs/editorial/article-017.webp",
+    "alt": "person using MacBook Air"
+  },
+  "article-018": {
+    "path": "/images/blogs/editorial/article-018.webp",
+    "alt": "Glowing ai chip on a circuit board"
+  },
+  "article-019": {
+    "path": "/images/blogs/editorial/article-019.webp",
+    "alt": "Artificial intelligence concept within a human head"
+  },
+  "article-020": {
+    "path": "/images/blogs/editorial/article-020.webp",
+    "alt": "Computer screen displaying HTML code for a web development project"
+  },
+  "article-021": {
+    "path": "/images/blogs/editorial/article-021.webp",
+    "alt": "Man presenting charts to colleagues in a meeting"
+  },
+  "article-022": {
+    "path": "/images/blogs/editorial/article-022.webp",
+    "alt": "person using microsoft surface laptop on lap with two other people"
+  },
+  "article-023": {
+    "path": "/images/blogs/editorial/article-023.webp",
+    "alt": "person analyzing business charts on laptop"
+  },
+  "article-024": {
+    "path": "/images/blogs/editorial/article-024.webp",
+    "alt": "Five people collaborating around a table with color swatches, charts, and coffee cups"
+  },
+  "article-025": {
+    "path": "/images/blogs/editorial/article-025.webp",
+    "alt": "Two monitors setup next to each other on a computer desk"
+  },
+  "article-026": {
+    "path": "/images/blogs/editorial/article-026.webp",
+    "alt": "Woman presenting a graph to an audience"
+  },
+  "article-027": {
+    "path": "/images/blogs/editorial/article-027.webp",
+    "alt": "man standing in front of people sitting beside table with laptop computers"
+  },
+  "article-028": {
+    "path": "/images/blogs/editorial/article-028.webp",
+    "alt": "man in gray shirt facing sticky notes"
+  },
+  "article-029": {
+    "path": "/images/blogs/editorial/article-029.webp",
+    "alt": "Diverse team collaborating around a computer screen"
+  },
+  "article-030": {
+    "path": "/images/blogs/editorial/article-030.webp",
+    "alt": "three men sitting while using laptops and watching man beside whiteboard"
+  },
+  "article-031": {
+    "path": "/images/blogs/editorial/article-031.webp",
+    "alt": "brown cardboard box on white table"
+  },
+  "article-032": {
+    "path": "/images/blogs/editorial/article-032.webp",
+    "alt": "person holding green paper"
+  },
+  "article-033": {
+    "path": "/images/blogs/editorial/article-033.webp",
+    "alt": "Two people brainstorming on a chalkboard wall"
+  },
+  "article-034": {
+    "path": "/images/blogs/editorial/article-034.webp",
+    "alt": "person holding cardboard box on table"
+  },
+  "article-035": {
+    "path": "/images/blogs/editorial/article-035.webp",
+    "alt": "Cardboard box sealed with red fragile tape"
+  },
+  "article-036": {
+    "path": "/images/blogs/editorial/article-036.webp",
+    "alt": "Hands typing on a laptop displaying a data spreadsheet"
+  },
+  "article-037": {
+    "path": "/images/blogs/editorial/article-037.webp",
+    "alt": "brown gift box on white surface"
+  },
+  "article-038": {
+    "path": "/images/blogs/editorial/article-038.webp",
+    "alt": "people sitting down near table with assorted laptop computers"
+  },
+  "article-039": {
+    "path": "/images/blogs/editorial/article-039.webp",
+    "alt": "An audience watching a speaker on a bright screen in a dark room"
+  },
+  "article-040": {
+    "path": "/images/blogs/editorial/article-040.webp",
+    "alt": "a group of white letters on a wooden surface"
+  },
+  "article-041": {
+    "path": "/images/blogs/editorial/article-041.webp",
+    "alt": "A tablet displaying a project management board with task cards on a desk"
+  },
+  "article-042": {
+    "path": "/images/blogs/editorial/article-042.webp",
+    "alt": "graphs of performance analytics on a laptop screen"
+  },
+  "article-043": {
+    "path": "/images/blogs/editorial/article-043.webp",
+    "alt": "monitor screengrab"
+  },
+  "article-044": {
+    "path": "/images/blogs/editorial/article-044.webp",
+    "alt": "A person using a digital drawing tablet and laptop with color swatches and markers"
+  },
+  "article-045": {
+    "path": "/images/blogs/editorial/article-045.webp",
+    "alt": "selective focus photography of people sits in front of table inside room"
+  },
+  "article-046": {
+    "path": "/images/blogs/editorial/article-046.webp",
+    "alt": "man using MacBook"
+  },
+  "article-047": {
+    "path": "/images/blogs/editorial/article-047.webp",
+    "alt": "black and silver laptop computer"
+  },
+  "article-048": {
+    "path": "/images/blogs/editorial/article-048.webp",
+    "alt": "person gesturing during meeting with laptop"
+  },
+  "article-049": {
+    "path": "/images/blogs/editorial/article-049.webp",
+    "alt": "person writing on printing paper"
+  },
+  "article-050": {
+    "path": "/images/blogs/editorial/article-050.webp",
+    "alt": "people sitting on chair"
+  },
+  "article-051": {
+    "path": "/images/blogs/editorial/article-051.webp",
+    "alt": "low angle photo of city high rise buildings during daytime"
+  },
+  "article-052": {
+    "path": "/images/blogs/editorial/article-052.webp",
+    "alt": "person working on blue and white paper on board"
+  },
+  "article-053": {
+    "path": "/images/blogs/editorial/article-053.webp",
+    "alt": "a computer screen with a bunch of data on it"
+  },
+  "article-054": {
+    "path": "/images/blogs/editorial/article-054.webp",
+    "alt": "man in black t-shirt sitting on white chair"
+  },
+  "article-055": {
+    "path": "/images/blogs/editorial/article-055.webp",
+    "alt": "people sitting on chair in front of computer monitor"
+  },
+  "article-056": {
+    "path": "/images/blogs/editorial/article-056.webp",
+    "alt": "two people drawing on whiteboard"
+  },
+  "article-057": {
+    "path": "/images/blogs/editorial/article-057.webp",
+    "alt": "person using MacBook Pro"
+  },
+  "article-058": {
+    "path": "/images/blogs/editorial/article-058.webp",
+    "alt": "A diverse group of people collaborating at a table in a modern office"
+  },
+  "article-059": {
+    "path": "/images/blogs/editorial/article-059.webp",
+    "alt": "black flat screen tv on brown wooden table"
+  },
+  "article-060": {
+    "path": "/images/blogs/editorial/article-060.webp",
+    "alt": "people standing inside city building"
+  },
+  "article-061": {
+    "path": "/images/blogs/editorial/article-061.webp",
+    "alt": "turned on black and grey laptop computer"
+  },
+  "article-062": {
+    "path": "/images/blogs/editorial/article-062.webp",
+    "alt": "A person placing a block into a pile of wooden blocks"
+  },
+  "article-063": {
+    "path": "/images/blogs/editorial/article-063.webp",
+    "alt": "sittin people beside table inside room"
+  },
+  "article-064": {
+    "path": "/images/blogs/editorial/article-064.webp",
+    "alt": "Svelte code displayed on a dark computer screen in a code editor"
+  },
+  "article-065": {
+    "path": "/images/blogs/editorial/article-065.webp",
+    "alt": "Workflow diagram, product brief, and user goals are shown"
+  },
+  "article-066": {
+    "path": "/images/blogs/editorial/article-066.webp",
+    "alt": "stock market chart displayed on laptop screen"
+  },
+  "article-067": {
+    "path": "/images/blogs/editorial/article-067.webp",
+    "alt": "a person holding a piece of paper over a laptop"
+  },
+  "article-068": {
+    "path": "/images/blogs/editorial/article-068.webp",
+    "alt": "woman in green shirt sitting in front of computer"
+  },
+  "article-069": {
+    "path": "/images/blogs/editorial/article-069.webp",
+    "alt": "Person holding shopping bags with a thumbs up"
+  },
+  "article-070": {
+    "path": "/images/blogs/editorial/article-070.webp",
+    "alt": "group of people having a meeting"
+  },
+  "article-071": {
+    "path": "/images/blogs/editorial/article-071.webp",
+    "alt": "a long hallway with glass doors leading to another room"
+  },
+  "article-072": {
+    "path": "/images/blogs/editorial/article-072.webp",
+    "alt": "closeup photo of eyeglasses"
+  },
+  "article-073": {
+    "path": "/images/blogs/editorial/article-073.webp",
+    "alt": "people sitting near table with laptop computer"
+  },
+  "article-074": {
+    "path": "/images/blogs/editorial/article-074.webp",
+    "alt": "A laptop screen displaying code and a steaming mug on a desk"
+  },
+  "article-075": {
+    "path": "/images/blogs/editorial/article-075.webp",
+    "alt": "turned-on MacBook Pro wit programming codes display"
+  },
+  "article-076": {
+    "path": "/images/blogs/editorial/article-076.webp",
+    "alt": "Man presenting ideas on whiteboard to colleagues"
+  },
+  "article-077": {
+    "path": "/images/blogs/editorial/article-077.webp",
+    "alt": "A brain over cpu represents artificial intelligence"
+  },
+  "article-078": {
+    "path": "/images/blogs/editorial/article-078.webp",
+    "alt": "robot playing piano"
+  },
+  "article-079": {
+    "path": "/images/blogs/editorial/article-079.webp",
+    "alt": "turned on MacBook Air on desk"
+  },
+  "article-080": {
+    "path": "/images/blogs/editorial/article-080.webp",
+    "alt": "Red 'buy now!' button on a computer keyboard"
+  },
+  "article-081": {
+    "path": "/images/blogs/editorial/article-081.webp",
+    "alt": "Two people working on computer code at monitors in a bright office workspace"
+  },
+  "article-082": {
+    "path": "/images/blogs/editorial/article-082.webp",
+    "alt": "a computer with a keyboard and mouse"
+  },
+  "article-083": {
+    "path": "/images/blogs/editorial/article-083.webp",
+    "alt": "laptop computer beside monitor with keyboard and mouse"
+  },
+  "article-084": {
+    "path": "/images/blogs/editorial/article-084.webp",
+    "alt": "lines of HTML codes"
+  },
+  "article-085": {
+    "path": "/images/blogs/editorial/article-085.webp",
+    "alt": "People working in a modern office with a chalkboard"
+  },
+  "article-086": {
+    "path": "/images/blogs/editorial/article-086.webp",
+    "alt": "Woman working on laptop with charts and graphs"
+  },
+  "article-087": {
+    "path": "/images/blogs/editorial/article-087.webp",
+    "alt": "four coworkers smiling around laptop at table"
+  },
+  "article-088": {
+    "path": "/images/blogs/editorial/article-088.webp",
+    "alt": "A modern desk setup with laptop and books"
+  },
+  "article-089": {
+    "path": "/images/blogs/editorial/article-089.webp",
+    "alt": "person writing on white paper"
+  },
+  "article-090": {
+    "path": "/images/blogs/editorial/article-090.webp",
+    "alt": "A MacBook with lines of code on its screen on a busy desk"
+  },
+  "article-091": {
+    "path": "/images/blogs/editorial/article-091.webp",
+    "alt": "JavaScript code displayed on a dark screen with colorful syntax highlighting"
+  },
+  "article-092": {
+    "path": "/images/blogs/editorial/article-092.webp",
+    "alt": "three men laughing while looking in the laptop inside room"
+  },
+  "article-093": {
+    "path": "/images/blogs/editorial/article-093.webp",
+    "alt": "people sitting at the table using laptops"
+  },
+  "article-094": {
+    "path": "/images/blogs/editorial/article-094.webp",
+    "alt": "three men sitting on chair beside tables"
+  },
+  "article-095": {
+    "path": "/images/blogs/editorial/article-095.webp",
+    "alt": "white robotic arm in display showroom"
+  },
+  "article-096": {
+    "path": "/images/blogs/editorial/article-096.webp",
+    "alt": "3 women sitting on chair in front of table with laptop computers"
+  },
+  "article-097": {
+    "path": "/images/blogs/editorial/article-097.webp",
+    "alt": "Man smiling with arms crossed in front of mind map"
+  },
+  "article-098": {
+    "path": "/images/blogs/editorial/article-098.webp",
+    "alt": "sticky notes on corkboard"
+  },
+  "article-099": {
+    "path": "/images/blogs/editorial/article-099.webp",
+    "alt": "blue industrial robot arm in factory"
+  },
+  "article-100": {
+    "path": "/images/blogs/editorial/article-100.webp",
+    "alt": "a group of people sitting around a table with laptops"
+  },
+  "article-101": {
+    "path": "/images/blogs/editorial/article-101.webp",
+    "alt": "person writing on dry-erase board"
+  },
+  "article-102": {
+    "path": "/images/blogs/editorial/article-102.webp",
+    "alt": "two colleagues discussing ideas at whiteboard"
+  },
+  "article-103": {
+    "path": "/images/blogs/editorial/article-103.webp",
+    "alt": "code editor displaying react source code"
+  },
+  "article-104": {
+    "path": "/images/blogs/editorial/article-104.webp",
+    "alt": "Computer screens displaying code with neon lighting"
+  },
+  "article-105": {
+    "path": "/images/blogs/editorial/article-105.webp",
+    "alt": "woman sitting at table"
+  },
+  "article-106": {
+    "path": "/images/blogs/editorial/article-106.webp",
+    "alt": "A teal funnel with four stacked segments against a black background"
+  },
+  "article-107": {
+    "path": "/images/blogs/editorial/article-107.webp",
+    "alt": "a close up of a computer screen with a graph on it"
+  },
+  "article-108": {
+    "path": "/images/blogs/editorial/article-108.webp",
+    "alt": "person pointing white paper on wall"
+  },
+  "article-109": {
+    "path": "/images/blogs/editorial/article-109.webp",
+    "alt": "A cardboard box sits on a textured surface"
+  },
+  "article-110": {
+    "path": "/images/blogs/editorial/article-110.webp",
+    "alt": "people on conference table looking at talking woman"
+  },
+  "article-111": {
+    "path": "/images/blogs/editorial/article-111.webp",
+    "alt": "architectural photography of building with people in it during nighttime"
+  },
+  "article-112": {
+    "path": "/images/blogs/editorial/article-112.webp",
+    "alt": "Team collaborating around a whiteboard in a modern office"
+  },
+  "article-113": {
+    "path": "/images/blogs/editorial/article-113.webp",
+    "alt": "monitor showing Java programming"
+  },
+  "article-114": {
+    "path": "/images/blogs/editorial/article-114.webp",
+    "alt": "Smiling man editing video on multiple computer monitors"
+  },
+  "article-115": {
+    "path": "/images/blogs/editorial/article-115.webp",
+    "alt": "Diverse team collaborating on sticky notes"
+  },
+  "article-116": {
+    "path": "/images/blogs/editorial/article-116.webp",
+    "alt": "cable network"
+  },
+  "article-117": {
+    "path": "/images/blogs/editorial/article-117.webp",
+    "alt": "laptop screen displaying colorful code"
+  },
+  "article-118": {
+    "path": "/images/blogs/editorial/article-118.webp",
+    "alt": "a computer chip in the shape of a human head"
+  },
+  "article-119": {
+    "path": "/images/blogs/editorial/article-119.webp",
+    "alt": "black laptop computer turned on on table"
+  },
+  "article-120": {
+    "path": "/images/blogs/editorial/article-120.webp",
+    "alt": "People use a kanban board for task management"
+  },
+  "article-121": {
+    "path": "/images/blogs/editorial/article-121.webp",
+    "alt": "Ai brain inside a lightbulb illustrates an idea"
+  },
+  "article-122": {
+    "path": "/images/blogs/editorial/article-122.webp",
+    "alt": "colorful sticky notes pinned to board"
+  },
+  "article-123": {
+    "path": "/images/blogs/editorial/article-123.webp",
+    "alt": "Someone analyzes financial data on a tablet"
+  },
+  "article-124": {
+    "path": "/images/blogs/editorial/article-124.webp",
+    "alt": "A square of aluminum is resting on glass"
+  },
+  "article-125": {
+    "path": "/images/blogs/editorial/article-125.webp",
+    "alt": "Woman presenting a business strategy to colleagues"
+  },
+  "article-126": {
+    "path": "/images/blogs/editorial/article-126.webp",
+    "alt": "Man holding credit card while looking at laptop"
+  },
+  "article-127": {
+    "path": "/images/blogs/editorial/article-127.webp",
+    "alt": "depth of field photography of man playing chess"
+  },
+  "article-128": {
+    "path": "/images/blogs/editorial/article-128.webp",
+    "alt": "man wearing gray polo shirt beside dry-erase board"
+  },
+  "article-129": {
+    "path": "/images/blogs/editorial/article-129.webp",
+    "alt": "Someone works at their computer with a mouse"
+  },
+  "article-130": {
+    "path": "/images/blogs/editorial/article-130.webp",
+    "alt": "man in black crew neck t-shirt wearing black headphones"
+  },
+  "article-131": {
+    "path": "/images/blogs/editorial/article-131.webp",
+    "alt": "person holding pen near paper"
+  },
+  "article-132": {
+    "path": "/images/blogs/editorial/article-132.webp",
+    "alt": "two Apple keyboards"
+  },
+  "article-133": {
+    "path": "/images/blogs/editorial/article-133.webp",
+    "alt": "yellow click pen on white printer paper"
+  },
+  "article-134": {
+    "path": "/images/blogs/editorial/article-134.webp",
+    "alt": "black computer keyboard"
+  },
+  "article-135": {
+    "path": "/images/blogs/editorial/article-135.webp",
+    "alt": "Diverse business team collaborating in a modern office"
+  },
+  "article-136": {
+    "path": "/images/blogs/editorial/article-136.webp",
+    "alt": "A laptop displaying a November 2026 calendar, a coffee mug, and a notebook"
+  },
+  "article-137": {
+    "path": "/images/blogs/editorial/article-137.webp",
+    "alt": "assorted-color sticky notes"
+  },
+  "article-138": {
+    "path": "/images/blogs/editorial/article-138.webp",
+    "alt": "low angle photography of architectural building"
+  },
+  "article-139": {
+    "path": "/images/blogs/editorial/article-139.webp",
+    "alt": "black pencil on white printerpaper"
+  },
+  "article-140": {
+    "path": "/images/blogs/editorial/article-140.webp",
+    "alt": "a close up of a piece of paper"
+  },
+  "article-141": {
+    "path": "/images/blogs/editorial/article-141.webp",
+    "alt": "man holding incandescent bulb"
+  },
+  "article-142": {
+    "path": "/images/blogs/editorial/article-142.webp",
+    "alt": "a computer screen with a bunch of code on it"
+  },
+  "article-143": {
+    "path": "/images/blogs/editorial/article-143.webp",
+    "alt": "a computer monitor and a toy figure"
+  },
+  "article-144": {
+    "path": "/images/blogs/editorial/article-144.webp",
+    "alt": "two black flat screen computer monitors"
+  },
+  "article-145": {
+    "path": "/images/blogs/editorial/article-145.webp",
+    "alt": "a person is writing on a piece of paper"
+  },
+  "article-146": {
+    "path": "/images/blogs/editorial/article-146.webp",
+    "alt": "man in gray jacket using macbook pro"
+  },
+  "article-147": {
+    "path": "/images/blogs/editorial/article-147.webp",
+    "alt": "Tablet displaying creative software with abstract shapes"
+  },
+  "article-148": {
+    "path": "/images/blogs/editorial/article-148.webp",
+    "alt": "A white keyboard, laptop, and book on a clean desk in a workspace"
+  },
+  "article-149": {
+    "path": "/images/blogs/editorial/article-149.webp",
+    "alt": "A closed cardboard box sits on a striped rug"
+  },
+  "article-150": {
+    "path": "/images/blogs/editorial/article-150.webp",
+    "alt": "Two professionals shaking hands across a table"
+  },
+  "article-151": {
+    "path": "/images/blogs/editorial/article-151.webp",
+    "alt": "Woman checking package with phone near laptop and boxes"
+  },
+  "article-152": {
+    "path": "/images/blogs/editorial/article-152.webp",
+    "alt": "man and woman standing in front of whiteboard"
+  },
+  "article-153": {
+    "path": "/images/blogs/editorial/article-153.webp",
+    "alt": "red-labeled amber glass tub on a box"
+  },
+  "article-154": {
+    "path": "/images/blogs/editorial/article-154.webp",
+    "alt": "Camera, microphone, and laptop set up for recording"
+  },
+  "article-155": {
+    "path": "/images/blogs/editorial/article-155.webp",
+    "alt": "a toy rocket is sitting on top of a computer screen"
+  },
+  "article-156": {
+    "path": "/images/blogs/editorial/article-156.webp",
+    "alt": "Woman in suit reviews document with man"
+  },
+  "article-157": {
+    "path": "/images/blogs/editorial/article-157.webp",
+    "alt": "silver MacBook Pro on white table"
+  },
+  "article-158": {
+    "path": "/images/blogs/editorial/article-158.webp",
+    "alt": "Someone is checking items off a checklist"
+  },
+  "article-159": {
+    "path": "/images/blogs/editorial/article-159.webp",
+    "alt": "a desk with a computer monitor and keyboard on it"
+  },
+  "article-160": {
+    "path": "/images/blogs/editorial/article-160.webp",
+    "alt": "man in black long sleeve shirt using computer"
+  },
+  "article-161": {
+    "path": "/images/blogs/editorial/article-161.webp",
+    "alt": "turned silver iMac"
+  },
+  "article-162": {
+    "path": "/images/blogs/editorial/article-162.webp",
+    "alt": "Team brainstorms using sticky notes on glass wall"
+  },
+  "article-163": {
+    "path": "/images/blogs/editorial/article-163.webp",
+    "alt": "Hand drawing a diagram on a whiteboard"
+  },
+  "article-164": {
+    "path": "/images/blogs/editorial/article-164.webp",
+    "alt": "a desk with a keyboard, pencils, and various color samples"
+  }
+}

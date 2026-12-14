@@ -1,6 +1,6 @@
 import { blogArticles } from "./blogArticles";
 export const blogsContent = {
- searchPlaceholder: "Search articles or sources...", industryLabel: "All industries", topicLabel: "All topics",
+ searchPlaceholder: "Search blogs...", industryLabel: "All industries", topicLabel: "All topics",
  emptyMessage: "No articles match your search. Try another keyword or clear the filters.",
  posts: blogArticles,
 };

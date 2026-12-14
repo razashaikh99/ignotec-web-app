@@ -1,14 +1,6 @@
-import { blogGuides } from "./blogGuides.js";
-import resources from "./blogResources.json" with { type: "json" };
-import summaries from "./blogResourceSummaries.json" with { type: "json" };
-import localImages from "./blogLocalImages.json" with { type: "json" };
-
-const images = new Map(Object.entries(localImages));
-const guideImageIds = [
-    "guide-search", "guide-search", "guide-software", "guide-commerce",
-    "guide-analytics", "guide-ai", "guide-software", "guide-analytics",
-    "guide-automation", "guide-cloud", "guide-content", "guide-partner",
-];
+﻿import { blogGuides } from "./blogGuides.js";
+import editorial from "./blogEditorial.json" with { type: "json" };
+import images from "./blogEditorialImages.json" with { type: "json" };
 
 export function classifyBlog(title) {
     if (/local seo|local business|business listing/i.test(title)) return "Local SEO";
@@ -21,35 +13,34 @@ export function classifyBlog(title) {
     return "Digital Marketing";
 }
 
-function withImage(article, imageId) {
-    const image = images.get(imageId);
-    if (!image) throw new Error(`Missing local blog image: ${imageId}`);
-    return { ...article, image: image.path, imageAlt: article.title, imageCredit: image.credit };
+const nextSteps = {
+    "Digital Commerce": ["Map one complete order journey, including exceptions and returns.", "Check product, payment and fulfilment ownership with the people involved.", "Review a working example before expanding the scope."],
+    "SEO, AEO & GEO": ["Choose a customer question and the page that should answer it.", "Check the page's accessibility, accuracy and next action.", "Record relevant enquiries alongside discovery metrics."],
+    "Local SEO": ["Confirm actual service coverage and business contact details.", "Review the journey from local discovery to a useful enquiry.", "Keep account ownership and information updates assigned."],
+    "Artificial Intelligence": ["Choose a contained task and approved input information.", "Define human review, exceptions and responsibility for the output.", "Compare the assisted process with an observed starting point."],
+    "Software Engineering": ["Describe the first useful user task and its expected result.", "Identify data, access and integration dependencies.", "Test a working version and agree maintenance ownership."],
+    "Cloud & IT": ["Map the systems, access and data involved in the workload.", "Agree operational responsibilities and recovery requirements.", "Test the relevant failure and restoration journey."],
+    "Business Automation": ["Map the current process and the owner of each record.", "Define review, exception and escalation steps.", "Automate a small handover before extending the workflow."],
+    "Digital Marketing": ["Define the audience, offer and useful customer outcome.", "Connect the message, landing experience and response process.", "Review outcome quality together with the full delivery costs."],
+};
+
+function withImage(article, key) {
+    const image = images[key];
+    if (!image) throw new Error(`Missing editorial image: ${key}`);
+    return { ...article, image: image.path, imageAlt: image.alt, imageWidth: 1600, imageHeight: 1000 };
 }
 
 export const blogArticles = [
-    ...blogGuides.map((guide, index) => withImage({
-        ...guide, id: `ignotec-${guide.slug}`, kind: "guide", sourceName: "Ignotec",
-    }, guideImageIds[index])),
-    ...resources.map((resource) => {
-        const summary = summaries[resource.id];
-        if (!summary?.[0] || !summary?.[1] || !resource.slug) throw new Error(`Incomplete article: ${resource.id}`);
-        const topic = classifyBlog(resource.title);
-        const relatedGuide = blogGuides.find((guide) => guide.topic === topic) || blogGuides[11];
+    ...blogGuides.map((guide, index) => withImage({ ...guide, id: `ignotec-${guide.slug}`, kind: "guide", sourceName: "Ignotec", sources: [] }, `article-${String(index + 1).padStart(3, "0")}`)),
+    ...editorial.map((article) => {
+        const guide = blogGuides.find((entry) => entry.topic === article.topic) || blogGuides[11];
         return withImage({
-            ...resource,
-            kind: "brief",
-            topic,
-            industry: "Cross-industry",
-            keywords: [topic, ...relatedGuide.keywords],
-            excerpt: summary[0],
-            intro: summary[0],
-            sections: [{ heading: "Putting this into practice", paragraphs: [summary[1]] }],
-            checklist: [],
-            faqs: [],
-            sources: [],
-            relatedGuideSlug: relatedGuide.slug,
-        }, images.has(resource.id) ? resource.id : "guide-commerce");
+            id: article.id, slug: article.slug, title: article.title, kind: "insight", sourceName: "Ignotec",
+            topic: article.topic, industry: "Cross-industry", keywords: [article.topic, ...guide.keywords],
+            excerpt: article.intro, intro: article.intro,
+            sections: [{ heading: "A practical way forward", paragraphs: [article.practical] }],
+            checklist: nextSteps[article.topic] || nextSteps["Digital Marketing"], faqs: [], sources: [], relatedGuideSlug: guide.slug,
+        }, article.imageKey);
     }),
 ];
 

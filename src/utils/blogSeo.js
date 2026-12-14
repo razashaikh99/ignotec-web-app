@@ -20,13 +20,6 @@ export function blogSchema(article, origin) {
         author: { "@type": "Organization", name: "Ignotec", url: base },
         publisher: { "@type": "Organization", name: "Ignotec", url: base },
         keywords: article.keywords.join(", "), wordCount: blogWordCount(article),
-        ...(article.kind === "brief" ? {
-            genre: "Editorial summary",
-            isBasedOn: {
-                "@type": "Article", name: article.title, url: article.sourceUrl,
-                datePublished: article.sourcePublishedAt,
-                publisher: { "@type": "Organization", name: article.sourceName },
-            },
-        } : {}),
+        genre: article.kind === "guide" ? "Guide" : "Business insight",
     };
 }

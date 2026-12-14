@@ -9,7 +9,7 @@ const Blogs = () => {
 
     return (
         <main>
-            <BlogMetadata title="Technology, SEO, AEO & GEO Insights | Ignotec" description="Explore Ignotec guides and industry briefs on software engineering, SEO, AEO, GEO, AI automation, digital commerce and managed IT." />
+            <BlogMetadata title="Technology, SEO, AEO & GEO Insights | Ignotec" description="Explore Ignotec guides and original business insights on software engineering, SEO, AEO, GEO, AI automation, digital commerce and managed IT." />
             <BlogsHero />
             <BlogsSection />
             <BlogsContactCTA />

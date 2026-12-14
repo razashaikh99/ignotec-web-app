@@ -32,9 +32,9 @@ const BlogsSection = () => {
         <section aria-label="Blog articles" className="bg-white pt-12 pb-20 lg:pt-16 lg:pb-28">
             <SectionContainer>
                 <div className="mb-8 max-w-3xl">
-                    <h2 className="text-2xl font-semibold text-slate-950">Ignotec guides & industry reading</h2>
-                    <p className="mt-3 text-sm leading-6 text-slate-600">Explore practical guides on technology and digital growth, alongside our source-attributed summaries of industry articles. Read every guide and brief here on Ignotec.</p>
-                    <p className="mt-2 text-sm text-slate-500">{blogsContent.posts.filter((post) => post.kind === "guide").length} Ignotec guides | {blogsContent.posts.filter((post) => post.kind === "brief").length} industry briefs</p>
+                    <h2 className="text-2xl font-semibold text-slate-950">Ignotec guides & business insights</h2>
+                    <p className="mt-3 text-sm leading-6 text-slate-600">Explore original Ignotec guides and practical insights on software, AI, search, digital marketing, commerce and business operations.</p>
+                    <p className="mt-2 text-sm text-slate-500">{blogsContent.posts.filter((post) => post.kind === "guide").length} Ignotec guides | {blogsContent.posts.filter((post) => post.kind === "insight").length} Ignotec insights</p>
                 </div>
                 <form
                     role="search"
