@@ -3,51 +3,9 @@ import { serviceMenuGroups } from "./serviceMenu";
 import { industryMenuGroups } from "./industryMenu";
 import { insightMenuGroups } from "./insightMenu";
 
-const digitalAssetsMenuGroups = [
-    {
-        title: "Business Software",
-        items: [
-            ["ERP & Business Management", "erp-business-management"],
-            ["CRM & Sales Management", "crm-sales-management"],
-            ["POS & Retail Software", "pos-retail-software"],
-            ["E-Commerce Management Software", "ecommerce-management-software"],
-            ["Industry-Specific Software", "industry-specific-software"],
-        ],
-    },
-    {
-        title: "AI & Digital Tools",
-        items: [
-            ["AI & Automation Tools", "ai-automation-tools"],
-            ["Productivity & Utility Tools", "productivity-utility-tools"],
-            ["Marketing & SEO Tools", "marketing-seo-tools"],
-            ["Developer Tools & Integrations", "developer-tools-integrations"],
-            ["Digital Resources & Templates", "digital-resources-templates"],
-        ],
-    },
-];
+import { digitalAssetsMenuGroups } from "./digitalAssetsMenu";
 
-const startupMenuGroups = [
-    {
-        title: "Launch Your Startup",
-        items: [
-            ["Idea Validation", "/startup-enablement/idea-validation"],
-            ["Product Discovery & Strategy", "/startup-enablement/product-discovery-strategy"],
-            ["MVP Development", "/startup-enablement/mvp-development"],
-            ["Startup Branding", "/startup-enablement/startup-branding"],
-            ["Go-to-Market Strategy", "/startup-enablement/go-to-market-strategy"],
-        ],
-    },
-    {
-        title: "Scale Your Startup",
-        items: [
-            ["Technology Consulting", "/startup-enablement/technology-consulting"],
-            ["Product Scaling", "/startup-enablement/product-scaling"],
-            ["Customer Acquisition", "/startup-enablement/customer-acquisition"],
-            ["Operational Automation", "/startup-enablement/operational-automation"],
-            ["Dedicated Technology Teams", "/startup-enablement/dedicated-technology-teams"],
-        ],
-    },
-];
+import { startupMenuGroups } from "./startupMenu";
 
 const aboutMenuGroups = [
     {

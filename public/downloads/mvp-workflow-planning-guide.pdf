@@ -1,0 +1,85 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [5 0 R 7 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3100 >>
+stream
+0.16 0.16 0.24 rg
+BT /F2 14 Tf 50 795 Td (IGNOTEC / PRACTICAL GUIDES) Tj ET
+0.48 0.25 0.7 RG 50 780 m 545 780 l S
+BT /F2 20 Tf 50 750 Td (From MVP to SaaS: Plan Software Around the) Tj ET
+BT /F2 20 Tf 50 717 Td (First Useful Workflow) Tj ET
+BT /F1 11 Tf 50 674 Td (A minimum viable product should prove that a specific group can complete a useful task.) Tj ET
+BT /F1 11 Tf 50 655.85 Td (For a SaaS business, that includes the operational basics: account access, data) Tj ET
+BT /F1 11 Tf 50 637.7 Td (boundaries, support and a way to understand whether customers return.) Tj ET
+BT /F2 14 Tf 50 609.5500000000001 Td (Define the smallest complete outcome) Tj ET
+BT /F1 11 Tf 50 576.45 Td (Choose one user role and describe the job from start to finish. For a booking product,) Tj ET
+BT /F1 11 Tf 50 558.3000000000001 Td (this might include availability, reservation, confirmation and cancellation. Write) Tj ET
+BT /F1 11 Tf 50 540.1500000000001 Td (acceptance criteria and identify the systems that must exchange data.) Tj ET
+BT /F1 11 Tf 50 512.0000000000001 Td (Choose a web app, mobile app or both based on the actual usage context. Offline work,) Tj ET
+BT /F1 11 Tf 50 493.85000000000014 Td (device features and distribution needs matter more than following a technology trend.) Tj ET
+BT /F2 14 Tf 50 465.70000000000016 Td (Treat scale as a design decision) Tj ET
+BT /F1 11 Tf 50 432.60000000000014 Td (Plan identity, permissions, database boundaries and monitoring early. For multi-tenant) Tj ET
+BT /F1 11 Tf 50 414.45000000000016 Td (software, explicitly test that one customer's data cannot be accessed by another. Keep) Tj ET
+BT /F1 11 Tf 50 396.3000000000002 Td (integrations behind clear interfaces so third-party changes do not spread across the) Tj ET
+BT /F1 11 Tf 50 378.1500000000002 Td (application.) Tj ET
+BT /F1 11 Tf 50 350.0000000000002 Td (Select a stack the team can operate and maintain. A modern framework helps only when) Tj ET
+BT /F1 11 Tf 50 331.85000000000025 Td (its deployment, testing and support needs match your delivery capacity.) Tj ET
+BT /F2 14 Tf 50 303.7000000000003 Td (Launch with feedback and ownership) Tj ET
+BT /F1 11 Tf 50 270.60000000000025 Td (Use staged releases, backups and a rollback plan. Track whether users finish the core) Tj ET
+BT /F1 11 Tf 50 252.45000000000024 Td (task and where support is needed. Assign ownership for incidents, billing questions and) Tj ET
+BT /F1 11 Tf 50 234.30000000000024 Td (updates. Expand features when evidence supports them instead of treating the MVP) Tj ET
+BT /F1 11 Tf 50 216.15000000000023 Td (backlog as a permanent promise.) Tj ET
+BT /F2 14 Tf 50 188.00000000000023 Td (Planning checklist) Tj ET
+BT /F1 11 Tf 50 154.90000000000023 Td (1. Choose the first complete user workflow.) Tj ET
+BT /F1 11 Tf 50 126.75000000000023 Td (2. Write acceptance and security criteria.) Tj ET
+BT /F1 11 Tf 50 98.60000000000022 Td (3. Plan tenant isolation and integrations.) Tj ET
+BT /F1 11 Tf 50 70.45000000000022 Td (4. Launch with monitoring and a rollback path.) Tj ET
+BT /F1 9 Tf 50 35 Td (Ignotec | 1 / 2 | ignotec.com) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 549 >>
+stream
+0.16 0.16 0.24 rg
+BT /F2 14 Tf 50 795 Td (IGNOTEC / PRACTICAL GUIDES) Tj ET
+0.48 0.25 0.7 RG 50 780 m 545 780 l S
+BT /F2 11 Tf 50 750 Td (Can every MVP be delivered in a fixed number of days?) Tj ET
+BT /F1 11 Tf 50 721.85 Td (No. Scope, integrations, approvals and data migration determine the work. Agree on a) Tj ET
+BT /F1 11 Tf 50 703.7 Td (realistic delivery plan after discovery.) Tj ET
+BT /F1 11 Tf 50 675.5500000000001 Td (Discuss your next step with Ignotec: info@ignotec.com) Tj ET
+BT /F1 9 Tf 50 35 Td (Ignotec | 2 / 2 | ignotec.com) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000402 00000 n 
+0000003554 00000 n 
+0000003690 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+4290
+%%EOF

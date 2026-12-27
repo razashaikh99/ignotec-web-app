@@ -163,9 +163,7 @@ const Footer = () => {
                 <div className="mx-auto flex max-w-480 flex-col items-start justify-between gap-5 px-6 py-7 text-sm tracking-wide text-footer-ink lg:flex-row lg:items-center lg:px-11">
                     <div className="flex flex-wrap gap-x-8 gap-y-3">
                         {legalLinks.map(([label, path]) => (
-                            <Link key={path} to={path} className="transition-colors hover:text-purple-700">
-                                {label}
-                            </Link>
+                            path.endsWith(".xml") ? <a key={path} href={path} className="transition-colors hover:text-purple-700">{label}</a> : <Link key={path} to={path} className="transition-colors hover:text-purple-700">{label}</Link>
                         ))}
                     </div>
                     <Text>© {new Date().getFullYear()} Ignotec. All Rights Reserved.</Text>

@@ -148,3 +148,26 @@ After building, run `node --test scripts/industry-pages.test.mjs scripts/service
 The reference supplies the visual direction: a charcoal and white hero, section navigation, line illustration, dark mission/values and approach sections, horizontal portfolio/team cards, a workplace mosaic and contact tabs. The balloon is an original inline SVG; new raster photos are local WebP with origins in `aboutImageCredits.json`. Photographs illustrate working environments and capabilities. Team cards describe disciplines, portfolio cards are labelled illustrative project directions, collaboration content invites enquiries and global presence provides verified contact routes without inventing staff biographies, client work, offices, awards or partnership claims.
 
 The production build renders `/about` into readable HTML from the same component, includes its styles before JavaScript runs, adds AboutPage/Organization/Breadcrumb schema and includes the canonical URL in the combined sitemap. Section scrolling and illustration motion respect reduced motion; horizontal tracks support touch, keyboard focus and arrow buttons, and contact tabs support arrow/Home/End keys. Validate after building with `node --test scripts/about-page.test.mjs scripts/industry-pages.test.mjs scripts/service-pages.test.mjs scripts/blog-content.test.mjs`.
+
+## Digital Assets
+
+`/digital-assets` and `/digital-assets/:assetSlug` share the reusable template in `src/pages/DigitalAssets/`. The two five-item navigation groups come from `src/config/digitalAssetsMenu.js`. All ten category configurations and the overview live in `src/config/digitalAssetPages.js`: hero copy, descriptions, local WebP images and alt text, five capability rows, technology choices, relevant guides and FAQs. The shared delivery process and labels are configured there too.
+
+The template reuses the established service-page hero, alternating stories, sticky offerings, statement, technology marks and accessible featured-insight rotation. The overview adds a grouped category directory; category pages link to the other four assets in their group. Navigation and site search use the same canonical URLs. Product availability, delivery format, licensing and support are described as engagement-specific rather than implying immediate downloads, checkout or fabricated software releases.
+
+The production build renders all eleven routes with early CSS, unique metadata, CollectionPage/ItemList/Breadcrumb/FAQ schema and a dedicated `digital-asset-sitemap.xml`, also included in the combined sitemap. Run `node --test scripts/digital-asset-pages.test.mjs scripts/service-pages.test.mjs scripts/industry-pages.test.mjs scripts/about-page.test.mjs scripts/blog-content.test.mjs` after building to validate the new pages and existing routes.
+
+## Startup Enablement
+
+`/startup-enablement` and `/startup-enablement/:startupSlug` use one template in `src/pages/Startup/`. `src/config/startupMenu.js` supplies the header's five Launch Your Startup and five Scale Your Startup links. Each of the ten definitions in `src/config/startupPages.js` configures the hero, original descriptions, local WebP images and alt text, offerings, technology choices, related guides and FAQs. The overview and shared process copy live in that configuration too.
+
+The template uses the established service-page layout and shared configurable directory, process and question components. Category pages show the other four capabilities in their stage. The header and site search link to the canonical routes. Engagement copy describes scoped work and review responsibilities without inventing launch guarantees, customer results or immediately available team capacity.
+
+The build renders eleven Startup pages with early CSS, unique metadata, matching Service/Breadcrumb/FAQ schema and `startup-sitemap.xml`, included in the combined sitemap. Run `node --test scripts/startup-pages.test.mjs scripts/digital-asset-pages.test.mjs scripts/service-pages.test.mjs scripts/industry-pages.test.mjs scripts/about-page.test.mjs scripts/blog-content.test.mjs` after building to validate all configured pages and existing content.
+## Insights pages
+
+The remaining Insights destinations use one collection/detail template in `src/pages/Insights`. Category copy, reading cards and downloadable-guide definitions live in `src/config/insightPages.js`; original briefs, illustrative scenarios, website notes and workshop outlines live in `src/config/insightEntries.js`. Existing `/insights/blogs` pages keep their own template and routes.
+
+`npm run build` generates three local PDF guides from the original blog-guide content, then prerenders the 23 Insights routes with canonical metadata and structured data. The generated `insight-sitemap.xml` is also included in the combined sitemap. Workshop outlines do not imply scheduled events, and illustrative scenarios do not claim client results.
+
+Verify built Insights pages with `node --test scripts/insight-pages.test.mjs`.

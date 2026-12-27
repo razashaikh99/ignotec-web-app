@@ -18,6 +18,6 @@ export const footerColumns = [
 export const legalLinks = [
     ["Privacy Policy", "/privacy-policy"],
     ["Terms & Conditions", "/terms"],
-    ["Sitemap", "/sitemap"],
+    ["Sitemap", "/sitemap.xml"],
     ["Cookie Policy", "/cookie-policy"],
 ];

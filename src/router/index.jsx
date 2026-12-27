@@ -10,6 +10,9 @@ const Careers = lazy(() => import("../pages/Careers"));
 const Services = lazy(() => import("../pages/Services"));
 const Industries = lazy(() => import("../pages/Industries"));
 const About = lazy(() => import("../pages/About"));
+const DigitalAssets = lazy(() => import("../pages/DigitalAssets"));
+const Startup = lazy(() => import("../pages/Startup"));
+const Insights = lazy(() => import("../pages/Insights"));
 
 function LegacyIndustryRoute() {
     const { industrySlug } = useParams();
@@ -37,6 +40,11 @@ const Router = () => {
 export default Router;
 
 const routes = [
+    ...["/insights", "/insights/:insightCategory", "/insights/:insightCategory/:entrySlug", "/case-studies", "/case-studies/:entrySlug"].map((path) => ({ path, component: <Suspense fallback={<div className="min-h-screen bg-slate-950" role="status" aria-label="Loading Insights" />}><Insights /></Suspense> })),
+    { path: "/startup-enablement", component: <Suspense fallback={<div className="min-h-screen bg-slate-950" role="status" aria-label="Loading Startup Enablement" />}><Startup /></Suspense> },
+    { path: "/startup-enablement/:startupSlug", component: <Suspense fallback={<div className="min-h-screen bg-slate-950" role="status" aria-label="Loading startup capability" />}><Startup /></Suspense> },
+    { path: "/digital-assets", component: <Suspense fallback={<div className="min-h-screen bg-slate-950" role="status" aria-label="Loading digital assets" />}><DigitalAssets /></Suspense> },
+    { path: "/digital-assets/:assetSlug", component: <Suspense fallback={<div className="min-h-screen bg-slate-950" role="status" aria-label="Loading digital asset" />}><DigitalAssets /></Suspense> },
     { path: "/about", component: <Suspense fallback={<div className="min-h-screen bg-[#25293d]" role="status" aria-label="Loading About Ignotec" />}><About /></Suspense> },
     { path: "/about/:aboutSection", component: <Suspense fallback={<div className="min-h-screen bg-[#25293d]" role="status" aria-label="Loading About Ignotec" />}><About /></Suspense> },
     { path: "/industries", component: <Suspense fallback={<div className="min-h-screen bg-slate-950" role="status" aria-label="Loading industries" />}><Industries /></Suspense> },

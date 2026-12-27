@@ -1,0 +1,85 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [5 0 R 7 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3071 >>
+stream
+0.16 0.16 0.24 rg
+BT /F2 14 Tf 50 795 Td (IGNOTEC / PRACTICAL GUIDES) Tj ET
+0.48 0.25 0.7 RG 50 780 m 545 780 l S
+BT /F2 20 Tf 50 750 Td (Managed IT, Cloud and Cybersecurity: Build a) Tj ET
+BT /F2 20 Tf 50 717 Td (Recovery-Ready Business) Tj ET
+BT /F1 11 Tf 50 674 Td (Resilient IT is an operating practice rather than a single product. A business needs to) Tj ET
+BT /F1 11 Tf 50 655.85 Td (know which systems it depends on, who can access them and how important work will) Tj ET
+BT /F1 11 Tf 50 637.7 Td (continue when a device, integration or provider fails.) Tj ET
+BT /F2 14 Tf 50 609.5500000000001 Td (Identify the services that matter most) Tj ET
+BT /F1 11 Tf 50 576.45 Td (Create an inventory of devices, accounts, software and providers. Rank services by) Tj ET
+BT /F1 11 Tf 50 558.3000000000001 Td (business impact and identify the data each one holds. Document who owns updates,) Tj ET
+BT /F1 11 Tf 50 540.1500000000001 Td (support requests and emergency access.) Tj ET
+BT /F1 11 Tf 50 512.0000000000001 Td (For cloud services, confirm where configuration, application security and backups) Tj ET
+BT /F1 11 Tf 50 493.85000000000014 Td (remain your responsibility. A managed platform does not eliminate the need to review) Tj ET
+BT /F1 11 Tf 50 475.70000000000016 Td (access and recovery procedures.) Tj ET
+BT /F2 14 Tf 50 447.5500000000002 Td (Reduce avoidable access risk) Tj ET
+BT /F1 11 Tf 50 414.45000000000016 Td (Use individual accounts, appropriate multifactor authentication and the minimum) Tj ET
+BT /F1 11 Tf 50 396.3000000000002 Td (permissions needed. Review access after role changes and departures. Keep secrets out) Tj ET
+BT /F1 11 Tf 50 378.1500000000002 Td (of public repositories and separate production access from everyday work.) Tj ET
+BT /F1 11 Tf 50 350.0000000000002 Td (Apply updates through a process that allows verification and rollback. Monitor for) Tj ET
+BT /F1 11 Tf 50 331.85000000000025 Td (failures and suspicious activity, but define who will respond; an alert without an) Tj ET
+BT /F1 11 Tf 50 313.7000000000003 Td (owner is not an incident-management plan.) Tj ET
+BT /F2 14 Tf 50 285.5500000000003 Td (Test recovery instead of assuming it) Tj ET
+BT /F1 11 Tf 50 252.45000000000027 Td (A backup is useful only if the team can restore it. Agree on acceptable data loss and) Tj ET
+BT /F1 11 Tf 50 234.30000000000027 Td (downtime, then test a representative recovery. Record dependencies, contact details and) Tj ET
+BT /F1 11 Tf 50 216.15000000000026 Td (a communication plan. Revisit these assumptions as the business grows.) Tj ET
+BT /F2 14 Tf 50 188.00000000000026 Td (Planning checklist) Tj ET
+BT /F1 11 Tf 50 154.90000000000026 Td (1. Inventory critical systems and accountable owners.) Tj ET
+BT /F1 11 Tf 50 126.75000000000026 Td (2. Review accounts and permissions regularly.) Tj ET
+BT /F1 11 Tf 50 98.60000000000025 Td (3. Define patching and incident procedures.) Tj ET
+BT /F1 11 Tf 50 70.45000000000024 Td (4. Test restore steps and recovery assumptions.) Tj ET
+BT /F1 9 Tf 50 35 Td (Ignotec | 1 / 2 | ignotec.com) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 576 >>
+stream
+0.16 0.16 0.24 rg
+BT /F2 14 Tf 50 795 Td (IGNOTEC / PRACTICAL GUIDES) Tj ET
+0.48 0.25 0.7 RG 50 780 m 545 780 l S
+BT /F2 11 Tf 50 750 Td (Does moving to the cloud remove cybersecurity responsibilities?) Tj ET
+BT /F1 11 Tf 50 721.85 Td (No. Responsibilities depend on the service, but identity, configuration, data handling) Tj ET
+BT /F1 11 Tf 50 703.7 Td (and application controls still need explicit ownership.) Tj ET
+BT /F1 11 Tf 50 675.5500000000001 Td (Discuss your next step with Ignotec: info@ignotec.com) Tj ET
+BT /F1 9 Tf 50 35 Td (Ignotec | 2 / 2 | ignotec.com) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000402 00000 n 
+0000003525 00000 n 
+0000003661 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+4288
+%%EOF

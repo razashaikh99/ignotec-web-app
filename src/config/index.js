@@ -6,7 +6,7 @@ export const partnersContent = {
     title: "Powered by Modern Technology",
     description: "We leverage modern development frameworks, cloud platforms and intelligent technologies to build secure, scalable and future-ready digital solutions.",
     buttonText: "EXPLORE OUR TECHNOLOGIES",
-    buttonPath: "/technologies",
+    buttonPath: "/services#service-technologies-title",
     partners: [
         { id: "react", name: "React", icon: "react", color: "#087ea4" },
         { id: "nextjs", name: "Next.js", icon: "nextjs", color: "#111111" },
@@ -98,7 +98,7 @@ export const featuredInsights = [
         description:
             "Discover how artificial intelligence, intelligent automation and modern digital technologies are transforming business operations, improving efficiency and enabling sustainable enterprise growth.",
         image: featureCard1,
-        path: "/insights/digital-transformation",
+        path: "/insights/technology",
     },
     {
         id: 2,
@@ -107,7 +107,7 @@ export const featuredInsights = [
         description:
             "Explore how custom software development, modern architectures and cloud-native technologies help businesses build secure, scalable and high-performance digital solutions.",
         image: featureCard2,
-        path: "/insights/intelligent-solutions",
+        path: "/insights/blogs/custom-software-saas-development-roadmap",
     },
     {
         id: 3,
@@ -116,7 +116,7 @@ export const featuredInsights = [
         description:
             "Discover how AI agents, generative AI and intelligent automation can streamline workflows, enhance decision-making and improve operational efficiency across industries.",
         image: featureCard3,
-        path: "/insights/generative-ai",
+        path: "/insights/blogs/ai-agents-workflow-automation",
     },
     {
         id: 4,
@@ -125,7 +125,7 @@ export const featuredInsights = [
         description:
             "Explore how search engine optimisation, answer engine optimisation and generative engine optimisation help businesses strengthen visibility across traditional and AI-powered search platforms.",
         image: featureCard4,
-        path: "/case-study/it-transformation",
+        path: "/insights/blogs/seo-aeo-geo-strategy-pakistan",
     },
     {
         id: 5,
@@ -134,7 +134,7 @@ export const featuredInsights = [
         description:
             "Discover how cloud computing, cybersecurity and managed IT services help businesses strengthen infrastructure, protect critical data and maintain operational continuity.",
         image: featureCard5,
-        path: "/insights/scalable-cloud-platforms",
+        path: "/insights/blogs/managed-it-cloud-cybersecurity-basics",
     },
     {
         id: 6,
@@ -143,7 +143,7 @@ export const featuredInsights = [
         description:
             "Explore how AI-powered commerce, omnichannel strategies and intelligent automation are reshaping online shopping experiences, customer engagement and sustainable e-commerce growth.",
         image: featureCard6,
-        path: "/insights/digital-product-design",
+        path: "/insights/blogs/shopify-woocommerce-custom-commerce",
     },
     {
         id: 7,
@@ -152,7 +152,7 @@ export const featuredInsights = [
         description:
             "Learn how intelligent workflow automation, integrated business systems and AI-powered tools can reduce manual processes, improve productivity and accelerate business growth.",
         image: featureCard7,
-        path: "/case-study/e-commerce-modernization",
+        path: "/insights/blogs/crm-sales-operations-automation",
     },
     {
         id: 8,
@@ -161,7 +161,7 @@ export const featuredInsights = [
         description:
             "Discover how cloud-based software, scalable SaaS platforms and innovative digital products enable businesses to modernise operations, improve accessibility and adapt to changing demands.",
         image: featureCard3,
-        path: "/insights/business-data-analytics",
+        path: "/insights/blogs/custom-software-saas-development-roadmap",
     },
 ];
 

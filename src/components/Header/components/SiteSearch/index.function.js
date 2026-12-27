@@ -3,8 +3,16 @@ import { blogArticles, blogPath } from "../../../../config/blogArticles";
 import { servicePages } from "../../../../config/servicePages";
 import { industryPages } from "../../../../config/industryPages";
 import { aboutSections } from "../../../../config/aboutPage";
+import { digitalAssetPages } from "../../../../config/digitalAssetPages";
+import { startupPages } from "../../../../config/startupPages";
+import { allInsightPages } from "../../../../config/insightPages";
 
 const pages = [
+    ...allInsightPages.map((page) => ({ title: page.name, path: page.path, category: page.type || "Insights", keywords: page.summary })),
+    { title: "Startup Enablement", path: "/startup-enablement", category: "Page", keywords: "launch scale founders product startup" },
+    ...startupPages.map((page) => ({ title: page.name, path: `/startup-enablement/${page.slug}`, category: "Startup Enablement", keywords: page.summary })),
+    { title: "Digital Assets", path: "/digital-assets", category: "Page", keywords: "business software AI tools resources" },
+    ...digitalAssetPages.map((asset) => ({ title: asset.name, path: `/digital-assets/${asset.slug}`, category: "Digital Asset", keywords: asset.summary })),
     { title: "Start Here", path: "/", category: "Page" },
     { title: "About Ignotec", path: "/about", category: "Page", keywords: "company who we are mission values" },
     ...aboutSections.map((section) => ({ title: section.label, path: `/about#${section.id}`, category: "About Ignotec" })),
