@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Local configuration (VITE_ values are public in browser builds).
+.env
+.env.*
+!.env.example
+
 # Temporary browser profiles, screenshots and local review scripts
 /.tmp-*
 

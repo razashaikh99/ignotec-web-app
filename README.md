@@ -171,3 +171,7 @@ The remaining Insights destinations use one collection/detail template in `src/p
 `npm run build` generates three local PDF guides from the original blog-guide content, then prerenders the 23 Insights routes with canonical metadata and structured data. The generated `insight-sitemap.xml` is also included in the combined sitemap. Workshop outlines do not imply scheduled events, and illustrative scenarios do not claim client results.
 
 Verify built Insights pages with `node --test scripts/insight-pages.test.mjs`.
+
+## Contact enquiry email delivery
+
+Home and Contact Us share the EmailJS enquiry service. Setup, field mapping, mock-only test commands and manual verification are documented in [docs/contact-enquiries.md](docs/contact-enquiries.md). Local `.env` files are ignored; `.env.example` lists the three public configuration values. No private key is required.

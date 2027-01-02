@@ -7,9 +7,12 @@
     "dev": "vite",
     "build": "node scripts/generate-insight-downloads.mjs && vite build && node scripts/generate-blog-pages.mjs && node scripts/generate-service-pages.mjs",
     "lint": "eslint .",
+    "test:contact": "node --test src/services/contactEnquiry.test.js src/validations_schemas/contact_validation_schema.test.js",
+    "test:contact:browser": "node scripts/contact-enquiry-browser.test.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@emailjs/browser": "^5.0.3",
     "@tailwindcss/vite": "^4.3.3",
     "country-flag-icons": "^1.6.20",
     "libphonenumber-js": "^1.13.15",

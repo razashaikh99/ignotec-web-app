@@ -7,7 +7,7 @@ const flagAssets = import.meta.glob("/node_modules/country-flag-icons/3x2/*.svg"
     import: "default",
 });
 
-const CountryField = ({ id, inputRef, countries, value, error, onChange, onBlur }) => (
+const CountryField = ({ id, inputRef, countries, value, error, onChange, onBlur, disabled = false }) => (
     <div>
         <label htmlFor={id} className="mb-2 block text-sm font-medium text-slate-900">
             Country <span className="text-red-500">*</span>
@@ -21,6 +21,7 @@ const CountryField = ({ id, inputRef, countries, value, error, onChange, onBlur 
             value={countries.find((country) => country.value === value) || null}
             placeholder="Search or select country"
             isSearchable
+            isDisabled={disabled}
             onChange={(option) => onChange(option?.value || "")}
             onBlur={onBlur}
             aria-required="true"

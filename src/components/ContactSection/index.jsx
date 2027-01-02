@@ -7,7 +7,7 @@ import Button from "../Button";
 import useContactSection from "./index.function";
 
 const ContactSection = ({ page = false }) => {
-    const { id, formRef, countryRef, countries, values, errors, status, update, onBlur, submit } =
+    const { id, formRef, countryRef, websiteRef, countries, values, errors, status, isSubmitting, cooldownSeconds, update, onBlur, submit } =
         useContactSection();
     const errorText = (name) => (
         <ErrorText id={`${id}-${name}-error`} className="mt-2 text-xs leading-5 text-red-600">
@@ -68,6 +68,8 @@ const ContactSection = ({ page = false }) => {
                 <form
                     ref={formRef}
                     onSubmit={submit}
+                    aria-label={page ? "Contact Us enquiry" : "Homepage enquiry"}
+                    aria-busy={isSubmitting}
                     noValidate
                     className={`w-full rounded-3xl bg-white p-6 sm:p-9 ${page ? "border border-purple-100 shadow-xl shadow-purple-950/5" : "shadow-2xl"}`}
                 >
@@ -81,7 +83,11 @@ const ContactSection = ({ page = false }) => {
                             </Text>
                         </div>
                     )}
-                    <div className="space-y-5">
+                    <div className="absolute -left-2500 top-0 size-px overflow-hidden" aria-hidden="true" inert>
+                        <label htmlFor={`${id}-website`}>Leave this field empty</label>
+                        <input ref={websiteRef} id={`${id}-website`} name="website" type="text" autoComplete="off" tabIndex={-1} />
+                    </div>
+                    <fieldset disabled={isSubmitting} className="min-w-0 space-y-5 border-0 p-0">
                         <div className="grid gap-4 sm:grid-cols-2">
                             {input("firstName", "First name", "First name", "text", true, "given-name")}
                             {input("lastName", "Last name", "Last name", "text", true, "family-name")}
@@ -95,6 +101,7 @@ const ContactSection = ({ page = false }) => {
                             error={errors.country}
                             onChange={(value) => update("country", value)}
                             onBlur={() => onBlur("country")}
+                            disabled={isSubmitting}
                         />
                         {input("email", "Email", "you@company.com", "email", false, "email")}
                         <div>
@@ -145,16 +152,17 @@ const ContactSection = ({ page = false }) => {
                             <Link to="/privacy-policy" className="text-purple-700 underline">Privacy Policy</Link>
                             {" and allow us to contact you about your enquiry."}
                         </Text>
-                        {errorText("submit")}
+                        {errors.submit && <div role="alert">{errorText("submit")}</div>}
                         {status && (
                             <Text role="status" className="rounded-xl bg-green-50 p-3 text-sm text-green-700">
                                 {status}
                             </Text>
                         )}
-                        <Button type="submit" variant="outline" showArrow={false} className="shadow-sm">
-                            Submit Enquiry
+                        {cooldownSeconds > 0 && !isSubmitting && <Text role="status" className="text-xs text-slate-500">You can send another enquiry in {cooldownSeconds} seconds.</Text>}
+                        <Button type="submit" variant="outline" showArrow={false} disabled={isSubmitting || cooldownSeconds > 0} className="shadow-sm">
+                            {isSubmitting ? "Sending Enquiry…" : "Submit Enquiry"}
                         </Button>
-                    </div>
+                    </fieldset>
                 </form>
             </div>
         </section>
